@@ -1,0 +1,304 @@
+{
+  "doa": [
+    {
+      "no": 1,
+      "judul": "Doa Niat Berwudhu",
+      "arab": "نَوَيْتُ الْوُضُوْءَ لِرَفْعِ الْحَدَثِ الْأَصْغَرِ فَرْضًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat berwudhu untuk menghilangkan hadas kecil, fardu karena Allah Ta'ala."
+    },
+    {
+      "no": 2,
+      "judul": "Doa Iftitah",
+      "arab": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ",
+      "arti": "Ya Allah, jauhkanlah antara aku dan kesalahan-kesalahanku sebagaimana Engkau menjauhkan antara timur dan barat."
+    },
+    {
+      "no": 3,
+      "judul": "Doa Ruku'",
+      "arab": "سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ",
+      "arti": "Maha Suci Tuhanku Yang Maha Agung dan segala puji bagi-Nya."
+    },
+    {
+      "no": 4,
+      "judul": "Doa I'tidal",
+      "arab": "رَبَّنَا لَكَ الْحَمْدُ مِلْءُ السَّمَاوَاتِ وَمِلْءُ الْأَرْضِ وَمِلْءُ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ",
+      "arti": "Wahai Tuhan kami, bagi-Mu segala puji, sepenuh langit dan sepenuh bumi serta sepenuh apa saja yang Engkau kehendaki setelah itu."
+    },
+    {
+      "no": 5,
+      "judul": "Doa Sujud",
+      "arab": "سُبْحَانَ رَبِّيَ الْأَعْلَى وَبِحَمْدِهِ",
+      "arti": "Maha Suci Tuhanku Yang Maha Tinggi dan segala puji bagi-Nya."
+    },
+    {
+      "no": 6,
+      "judul": "Doa Duduk di Antara Dua Sujud",
+      "arab": "رَبِّ اغْفِرْ لِي وَارْحَمْنِي وَاجْبُرْنِي وَارْفَعْنِي وَارْزُقْنِي وَاهْدِنِي وَعَافِنِي وَاعْفُ عَنِّي",
+      "arti": "Ya Tuhanku, ampunilah aku, sayangilah aku, cukupkanlah kekuranganku, tinggikanlah derajatku, berilah aku rezeki, berilah aku petunjuk, berilah aku kesehatan, dan maafkanlah aku."
+    },
+    {
+      "no": 7,
+      "judul": "Doa Sebelum Salam (Perlindungan dari Fitnah Dajjal)",
+      "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+      "arti": "Ya Allah, sesungguhnya aku berlindung kepada-Mu dari azab neraka Jahannam, dari azab kubur, dari fitnah kehidupan dan kematian, serta dari kejahatan fitnah Al-Masih Dajjal."
+    },
+    {
+      "no": 8,
+      "judul": "Doa Niat Puasa Ramadhan",
+      "arab": "نَوَيْتُ صَوْمَ غَدٍ عَنْ أَدَاءِ فَرْضِ شَهْرِ رَمَضَانَ هَذِهِ السَّنَةِ لِلَّهِ تَعَالَى",
+      "arti": "Aku niat berpuasa esok hari untuk menunaikan kewajiban bulan Ramadhan tahun ini karena Allah Ta'ala."
+    },
+    {
+      "no": 9,
+      "judul": "Doa Berbuka Puasa",
+      "arab": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+      "arti": "Telah hilang rasa haus, telah basah urat-urat, dan telah tetap pahala, insya Allah."
+    },
+    {
+      "no": 10,
+      "judul": "Doa Niat Zakat Fitrah (Untuk Diri Sendiri)",
+      "arab": "نَوَيْتُ أَنْ أُخْرِجَ زَكَاةَ الْفِطْرِ عَنْ نَفْسِي فَرْضًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat mengeluarkan zakat fitrah untuk diriku sendiri, fardu karena Allah Ta'ala."
+    },
+    {
+      "no": 11,
+      "judul": "Doa Niat Mandi Wajib (Junub)",
+      "arab": "نَوَيْتُ الْغُسْلَ لِرَفْعِ الْحَدَثِ الْأَكْبَرِ فَرْضًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat mandi untuk menghilangkan hadas besar, fardu karena Allah Ta'ala."
+    },
+    {
+      "no": 12,
+      "judul": "Doa Qunut (Shalat Subuh)",
+      "arab": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ",
+      "arti": "Ya Allah, berilah aku petunjuk sebagaimana orang-orang yang telah Engkau beri petunjuk, berilah aku kesehatan sebagaimana orang-orang yang telah Engkau beri kesehatan, pimpinlah aku sebagaimana orang-orang yang telah Engkau pimpin, berilah berkah pada segala apa yang telah Engkau berikan kepadaku, dan lindungilah aku dari kejahatan yang telah Engkau tetapkan."
+    },
+    {
+      "no": 13,
+      "judul": "Doa Setelah Shalat Dhuha",
+      "arab": "اللَّهُمَّ إِنَّ الضُّحَاءَ ضُحَاؤُكَ، وَالْبَهَاءَ بَهَاؤُكَ، وَالْجَمَالَ جَمَالُوكَ، وَالْقُوَّةَ قُوَّتُكَ، وَالْقُدْرَةَ قُدْرَتُكَ، وَالْعِصْمَةَ عِصْمَتُكَ",
+      "arti": "Ya Allah, sesungguhnya waktu dhuha adalah waktu dhuha-Mu, keagungan adalah keagungan-Mu, keindahan adalah keindahan-Mu, kekuatan adalah kekuatan-Mu, penjagaan adalah penjagaan-Mu."
+    },
+    {
+      "no": 14,
+      "judul": "Doa Shalat Istikhara (Mohon Petunjuk Pilihan)",
+      "arab": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ",
+      "arti": "Ya Allah, sesungguhnya aku meminta pilihan yang tepat kepada-Mu dengan ilmu-Mu dan aku memohon kekuatan dengan kekuatan-Mu serta aku memohon keutamaan-Mu yang besar."
+    },
+    {
+      "no": 15,
+      "judul": "Niat Puasa Senin",
+      "arab": "نَوَيْتُ صَوْمَ يَوْمِ الِاثْنَيْنِ سُنَّةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat puasa hari Senin, sunnah karena Allah Ta'ala."
+    },
+    {
+      "no": 16,
+      "judul": "Niat Puasa Kamis",
+      "arab": "نَوَيْتُ صَوْمَ يَوْمِ الْخَمِيسِ سُنَّةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat puasa hari Kamis, sunnah karena Allah Ta'ala."
+    },
+    {
+      "no": 17,
+      "judul": "Doa Membayar Zakat Maal (Harta)",
+      "arab": "اللَّهُمَّ اجْعَلْهَا مَغْنَمًا وَلَا تَجْعَلْهَا مَغْرَمًا",
+      "arti": "Ya Allah, jadikanlah ia (zakatku) sebagai simpanan yang menguntungkan dan janganlah Engkau jadikannya sebagai pemberian yang merugikan."
+    },
+    {
+      "no": 18,
+      "judul": "Niat Shalat Tahajjud",
+      "arab": "أُصَلِّي سُنَّةَ التَّهَجُّدِ رَكْعَتَيْنِ لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat sunnah tahajjud dua rakaat karena Allah Ta'ala."
+    },
+    {
+      "no": 19,
+      "judul": "Doa Saat Sujud Tilawah",
+      "arab": "سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ",
+      "arti": "Wajahku bersujud kepada Dzat yang menciptakannya, yang membentuk rupanya, dan yang membelah pendengaran serta penglihatannya dengan daya dan kekuatan-Nya."
+    },
+    {
+      "no": 20,
+      "judul": "Doa Mohon Haji yang Mabrur",
+      "arab": "اللَّهُمَّ اجْعَلْ حَجًّا مَبْرُورًا وَذَنْبًا مَغْفُورًا وَسَعْيًا مَشْكُورًا",
+      "arti": "Ya Allah, jadikanlah hajiku haji yang mabrur, dosa yang diampuni, dan sa'i yang diterima (disyukuri)."
+    },
+    {
+      "no": 21,
+      "judul": "Niat Shalat Witir (Satu Rakaat)",
+      "arab": "أُصَلِّي سُنَّةَ الْوِتْرِ رَكْعَةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat sunnah witir satu rakaat karena Allah Ta'ala."
+    },
+    {
+      "no": 22,
+      "judul": "Niat Shalat Tarawih",
+      "arab": "أُصَلِّي سُنَّةَ التَّرَاوِيْحِ رَكْعَتَيْنِ مُسْتَقْبِلَ الْقِبْلَةِ لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat sunnah tarawih dua rakaat dengan menghadap kiblat karena Allah Ta'ala."
+    },
+    {
+      "no": 23,
+      "judul": "Niat Puasa Arafah (9 Dzulhijjah)",
+      "arab": "نَوَيْتُ صَوْمَ عَرَفَةَ سُنَّةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat puasa sunnah Arafah karena Allah Ta'ala."
+    },
+    {
+      "no": 24,
+      "judul": "Niat Puasa Asyura (10 Muharram)",
+      "arab": "نَوَيْتُ صَوْمَ عَاشُوْرَاءَ سُنَّةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat puasa sunnah Asyura karena Allah Ta'ala."
+    },
+    {
+      "no": 25,
+      "judul": "Doa Masuk Masjid Nabawi",
+      "arab": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللهُمَّ اغْفِرْ لِي ذُنُوبِي، وَافْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+      "arti": "Dengan nama Allah, shalawat dan salam atas Rasulullah. Ya Allah, ampunilah dosa-dosaku dan bukakanlah pintu-pintu rahmat-Mu untukku."
+    },
+    {
+      "no": 26,
+      "judul": "Doa Talbiyah (Haji dan Umroh)",
+      "arab": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيكَ لَكَ",
+      "arti": "Aku datang memenuhi panggilan-Mu ya Allah, aku datang memenuhi panggilan-Mu. Aku datang memenuhi panggilan-Mu, tiada sekutu bagi-Mu, aku datang memenuhi panggilan-Mu. Sesungguhnya segala puji, nikmat, dan segenap kekuasaan adalah milik-Mu, tiada sekutu bagi-Mu."
+    },
+    {
+      "no": 27,
+      "judul": "Doa Antara Rukun Yamani dan Hajar Aswad (Tawaf)",
+      "arab": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "arti": "Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka."
+    },
+    {
+      "no": 28,
+      "judul": "Doa Saat Menyembelih Hewan Qurban",
+      "arab": "بِسْمِ اللهِ وَاللهُ أَكْبَرُ، اللَّهُمَّ هَذَا مِنْكَ وَلَكَ",
+      "arti": "Dengan nama Allah dan Allah Maha Besar. Ya Allah, qurban ini adalah dari-Mu dan untuk-Mu."
+    },
+    {
+      "no": 29,
+      "judul": "Doa Niat Itikaf di Masjid",
+      "arab": "نَوَيْتُ أَنْ أَعْتَكِفَ فِي هَذَا الْمَسْجِدِ لِلَّهِ تَعَالَى",
+      "arti": "Aku niat itikaf di masjid ini karena Allah Ta'ala."
+    },
+    {
+      "no": 30,
+      "judul": "Doa Setelah Selesai Shalat Witir",
+      "arab": "سُبْحَانَ الْمَلِكِ الْقُدُّوسِ (3x)",
+      "arti": "Maha Suci Allah, Raja Yang Maha Kudus (3x)."
+    },
+    {
+      "no": 31,
+      "judul": "Niat Shalat Jenazah (Laki-laki)",
+      "arab": "أُصَلِّي عَلَى هَذَا الْمَيِّتِ أَرْبَعَ تَكْبِيْرَاتٍ فَرْضَ كِفَايَةِ مَأْمُوْمًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat atas jenazah ini empat kali takbir fardu kifayah sebagai makmum karena Allah Ta'ala."
+    },
+    {
+      "no": 32,
+      "judul": "Niat Shalat Jenazah (Perempuan)",
+      "arab": "أُصَلِّي عَلَى هَذِهِ الْمَيِّتَةِ أَرْبَعَ تَكْبِيْرَاتٍ فَرْضَ كِفَايَةِ مَأْمُوْمًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat atas jenazah (perempuan) ini empat kali takbir fardu kifayah sebagai makmum karena Allah Ta'ala."
+    },
+    {
+      "no": 33,
+      "judul": "Doa Setelah Mendengar Adzan (Shalawat)",
+      "arab": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ",
+      "arti": "Ya Allah, limpahkanlah rahmat kepada junjungan kami Nabi Muhammad dan kepada keluarga junjungan kami Nabi Muhammad."
+    },
+    {
+      "no": 34,
+      "judul": "Niat Puasa Rajab",
+      "arab": "نَوَيْتُ صَوْمَ شَهْرِ رَجَبَ سُنَّةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat puasa bulan Rajab, sunnah karena Allah Ta'ala."
+    },
+    {
+      "no": 35,
+      "judul": "Niat Puasa Sya'ban",
+      "arab": "نَوَيْتُ صَوْمَ شَهْرِ شَعْبَانَ سُنَّةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat puasa bulan Sya'ban, sunnah karena Allah Ta'ala."
+    },
+    {
+      "no": 36,
+      "judul": "Niat Shalat Idul Fitri",
+      "arab": "أُصَلِّي سُنَّةً لِعِيْدِ الْفِطْرِ رَكْعَتَيْنِ مَأْمُوْمًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat sunnah Idul Fitri dua rakaat sebagai makmum karena Allah Ta'ala."
+    },
+    {
+      "no": 37,
+      "judul": "Niat Shalat Idul Adha",
+      "arab": "أُصَلِّي سُنَّةً لِعِيْدِ الْأَضْحَى رَكْعَتَيْنِ مَأْمُوْمًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat sunnah Idul Adha dua rakaat sebagai makmum karena Allah Ta'ala."
+    },
+    {
+      "no": 38,
+      "judul": "Niat Puasa Syawal (6 Hari)",
+      "arab": "نَوَيْتُ صَوْمَ غَدٍ عَنْ أَدَاءِ سُنَّةِ الشَّوَّالِ لِلَّهِ تَعَالَى",
+      "arti": "Aku niat puasa besok pagi dari sunnah Syawal karena Allah Ta'ala."
+    },
+    {
+      "no": 39,
+      "judul": "Doa Mohon Ampunan untuk Kaum Muslimin",
+      "arab": "اللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ",
+      "arti": "Ya Allah, ampunilah dosa kaum mukminin laki-laki dan perempuan, serta kaum muslimin laki-laki dan perempuan."
+    },
+    {
+      "no": 40,
+      "judul": "Doa Mohon Istiqamah dalam Ibadah",
+      "arab": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+      "arti": "Ya Allah, bantulah aku untuk selalu mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu."
+    },
+    {
+      "no": 41,
+      "judul": "Niat Puasa Daud",
+      "arab": "نَوَيْتُ صَوْمَ دَاوُدَ سُنَّةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat puasa Daud, sunnah karena Allah Ta'ala."
+    },
+    {
+      "no": 42,
+      "judul": "Niat Puasa Ayyamul Bidh (13, 14, 15 Hijriah)",
+      "arab": "نَوَيْتُ صَوْمَ أَيَّامِ الْبِيْضِ سُنَّةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat puasa Ayyamul Bidh, sunnah karena Allah Ta'ala."
+    },
+    {
+      "no": 43,
+      "judul": "Niat Shalat Gerhana Matahari (Kusuf)",
+      "arab": "أُصَلِّي سُنَّةَ الْكُسُوْفِ رَكْعَتَيْنِ مَأْمُوْمًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat sunnah gerhana matahari dua rakaat sebagai makmum karena Allah Ta'ala."
+    },
+    {
+      "no": 44,
+      "judul": "Niat Shalat Gerhana Bulan (Khusuf)",
+      "arab": "أُصَلِّي سُنَّةَ الْخُسُوْفِ رَكْعَتَيْنِ مَأْمُوْمًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat sunnah gerhana bulan dua rakaat sebagai makmum karena Allah Ta'ala."
+    },
+    {
+      "no": 45,
+      "judul": "Niat Shalat Istisqa (Mohon Hujan)",
+      "arab": "أُصَلِّي سُنَّةَ الِاسْتِسْقَاءِ رَكْعَتَيْنِ مَأْمُوْمًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat sunnah Istisqa dua rakaat sebagai makmum karena Allah Ta'ala."
+    },
+    {
+      "no": 46,
+      "judul": "Doa Ketika Melihat Ka'bah",
+      "arab": "اللَّهُمَّ زِدْ هَذَا الْبَيْتَ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَمَهَابَةً",
+      "arti": "Ya Allah, tambahkanlah kemuliaan, keagungan, kehormatan, dan kewibawaan pada rumah (Ka'bah) ini."
+    },
+    {
+      "no": 47,
+      "judul": "Doa Minum Air Zam-zam",
+      "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ",
+      "arti": "Ya Allah, aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang luas, dan kesembuhan dari segala penyakit."
+    },
+    {
+      "no": 48,
+      "judul": "Niat Shalat Rawatib Qobliyah Subuh",
+      "arab": "أُصَلِّي سُنَّةَ الصُّبْحِ رَكْعَتَيْنِ قَبْلِيَّةً لِلَّهِ تَعَالَى",
+      "arti": "Aku niat shalat sunnah sebelum Subuh dua rakaat karena Allah Ta'ala."
+    },
+    {
+      "no": 49,
+      "judul": "Niat Zakat Fitrah untuk Keluarga",
+      "arab": "نَوَيْتُ أَنْ أُخْرِجَ زَكَاةَ الْفِطْرِ عَنِّي وَعَنْ جَمِيْعِ مَا يَلْزَمُنِي نَفَقَاتُهُمْ شَرْعًا فَرْضًا لِلَّهِ تَعَالَى",
+      "arti": "Aku niat mengeluarkan zakat fitrah untuk diriku dan seluruh orang yang nafkahnya menjadi tanggunganku, fardu karena Allah Ta'ala."
+    },
+    {
+      "no": 50,
+      "judul": "Doa Mohon Khusnul Khotimah",
+      "arab": "اللَّهُمَّ اخْتِمْ لَنَا بِالْإِسْلَامِ وَاخْتِمْ لَنَا بِالْإِيمَانِ وَاخْتِمْ لَنَا بِحُسْنِ الْخَاتِمَةِ",
+      "arti": "Ya Allah, akhirilah hidup kami dengan Islam, akhirilah hidup kami dengan iman, dan akhirilah hidup kami dengan akhir yang baik (husnul khotimah)."
+    }
+  ]
+}
