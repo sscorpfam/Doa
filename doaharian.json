@@ -1,0 +1,244 @@
+{
+  "doa": [
+    {
+      "no": 1,
+      "judul": "Doa Sebelum Makan",
+      "arab": "اللَّهُمَّ بَارِكْ لَنَا فِيمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ",
+      "arti": "Ya Allah, berkahilah kami dalam rezeki yang Telah Engkau berikan kepada kami dan peliharalah kami dari siksa api neraka."
+    },
+    {
+      "no": 2,
+      "judul": "Doa Sesudah Makan",
+      "arab": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِينَ",
+      "arti": "Segala puji bagi Allah yang telah memberi makan kami dan minuman kami, serta menjadikan kami sebagai orang-orang muslim."
+    },
+    {
+      "no": 3,
+      "judul": "Doa Sebelum Tidur",
+      "arab": "بِاسْمِكَ اللَّهُمَّ أَحْيَا وَأَمُوتُ",
+      "arti": "Dengan nama-Mu ya Allah aku hidup dan aku mati."
+    },
+    {
+      "no": 4,
+      "judul": "Doa Bangun Tidur",
+      "arab": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+      "arti": "Segala puji bagi Allah yang telah menghidupkan kami sesudah mati (tidur) kami dan hanya kepada-Nya kami dikembalikan."
+    },
+    {
+      "no": 5,
+      "judul": "Doa Masuk Kamar Mandi",
+      "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+      "arti": "Ya Allah, sesungguhnya aku berlindung kepada-Mu dari godaan setan laki-laki dan setan perempuan."
+    },
+    {
+      "no": 6,
+      "judul": "Doa Keluar Kamar Mandi",
+      "arab": "غُفْرَانَكَ الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنِّي الْأَذَى وَعَافَانِي",
+      "arti": "Aku mohon ampunan-Mu. Segala puji bagi Allah yang telah menghilangkan penyakit dari tubuhku dan menjaga kesehatanku."
+    },
+    {
+      "no": 7,
+      "judul": "Doa Masuk Masjid",
+      "arab": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+      "arti": "Ya Allah, bukakanlah bagiku pintu-pintu rahmat-Mu."
+    },
+    {
+      "no": 8,
+      "judul": "Doa Keluar Masjid",
+      "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+      "arti": "Ya Allah, sesungguhnya aku memohon keutamaan dari-Mu."
+    },
+    {
+      "no": 9,
+      "judul": "Doa Untuk Kedua Orang Tua",
+      "arab": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+      "arti": "Ya Tuhanku, ampunilah dosaku dan dosa kedua orang tuaku, dan sayangilah mereka sebagaimana mereka menyayangiku di waktu kecil."
+    },
+    {
+      "no": 10,
+      "judul": "Doa Kebaikan Dunia Akhirat",
+      "arab": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "arti": "Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka."
+    },
+    {
+      "no": 11,
+      "judul": "Doa Memakai Pakaian",
+      "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا هُوَ لَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا هُوَ لَهُ",
+      "arti": "Ya Allah, sesungguhnya aku memohon kepada-Mu kebaikan pakaian ini dan kebaikan yang ada padanya, dan aku berlindung kepada-Mu dari kejahatan pakaian ini dan kejahatan yang ada padanya."
+    },
+    {
+      "no": 12,
+      "judul": "Doa Melepas Pakaian",
+      "arab": "بِسْمِ اللَّهِ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ",
+      "arti": "Dengan nama Allah yang tiada Tuhan selain Dia."
+    },
+    {
+      "no": 13,
+      "judul": "Doa Bercermin",
+      "arab": "اللَّهُمَّ كَمَا حَسَّنْتَ خَلْقِي فَحَسِّنْ خُلُقِي",
+      "arti": "Ya Allah, sebagaimana Engkau telah memperbagus penciptaanku, maka perbaguslah akhlakku."
+    },
+    {
+      "no": 14,
+      "judul": "Doa Keluar Rumah",
+      "arab": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+      "arti": "Dengan nama Allah, aku bertawakal kepada Allah, tiada daya dan upaya kecuali dengan kekuatan Allah."
+    },
+    {
+      "no": 15,
+      "judul": "Doa Masuk Rumah",
+      "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ الْمَوْلِجِ وَخَيْرَ الْمَخْرَجِ، بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى اللَّهِ رَبِّنَا تَوَكَّلْنَا",
+      "arti": "Ya Allah, sesungguhnya aku memohon kepada-Mu sebaik-baik tempat masuk dan sebaik-baik tempat keluar. Dengan nama Allah kami masuk, dan dengan nama Allah kami keluar, dan kepada Allah Tuhan kami, kami bertawakal."
+    },
+    {
+      "no": 16,
+      "judul": "Doa Naik Kendaraan",
+      "arab": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+      "arti": "Maha Suci Allah yang telah menundukkan semua ini bagi kami padahal kami sebelumnya tidak mampu menguasainya, dan sesungguhnya kami akan kembali kepada Tuhan kami."
+    },
+    {
+      "no": 17,
+      "judul": "Doa Menuju Masjid",
+      "arab": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَاجْعَلْ فِي سَمْعِي نُورًا، وَاجْعَلْ فِي بَصَرِي نُورًا",
+      "arti": "Ya Allah, jadikanlah cahaya di hatiku, cahaya di lidahku, cahaya di pendengaranku, dan cahaya di penglihatanku."
+    },
+    {
+      "no": 18,
+      "judul": "Doa Setelah Berwudhu",
+      "arab": "أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+      "arti": "Aku bersaksi bahwa tiada Tuhan selain Allah Yang Maha Esa, tiada sekutu bagi-Nya, dan aku bersaksi bahwa Muhammad adalah hamba dan utusan-Nya. Ya Allah, jadikanlah aku termasuk orang-orang yang bertaubat dan jadikanlah aku termasuk orang-orang yang menyucikan diri."
+    },
+    {
+      "no": 19,
+      "judul": "Doa Sebelum Belajar",
+      "arab": "رَبِّ زِدْنِي عِلْمًا وَارْزُقْنِي فَهْمًا",
+      "arti": "Ya Tuhanku, tambahkanlah kepadaku ilmu pengetahuan dan berilah aku karunia untuk memahaminya."
+    },
+    {
+      "no": 20,
+      "judul": "Doa Sesudah Belajar",
+      "arab": "اللَّهُمَّ أَرِنَا الْحَقَّ حَقًّا وَارْزُقْنَا اتِّبَاعَهُ، وَأَرِنَا الْبَاطِلَ بَاطِلًا وَارْزُقْنَا اجْتِنَابَهُ",
+      "arti": "Ya Allah, tunjukkanlah kepada kami yang benar itu benar dan berilah kami kemampuan untuk mengikutinya, dan tunjukkanlah kepada kami yang salah itu salah dan berilah kami kemampuan untuk menjauhinya."
+    },
+    {
+      "no": 21,
+      "judul": "Doa Ketika Turun Hujan",
+      "arab": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+      "arti": "Ya Allah, turunkanlah hujan yang bermanfaat."
+    },
+    {
+      "no": 22,
+      "judul": "Doa Setelah Hujan Berhenti",
+      "arab": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+      "arti": "Kita diberi hujan karena karunia dan rahmat Allah."
+    },
+    {
+      "no": 23,
+      "judul": "Doa Mendengar Petir",
+      "arab": "سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ",
+      "arti": "Maha Suci Allah yang petir bertasbih dengan memuji-Nya, begitu juga para malaikat karena takut kepada-Nya."
+    },
+    {
+      "no": 24,
+      "judul": "Doa Menjenguk Orang Sakit",
+      "arab": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ، شِفَاءً لاَ يُغَادِرُ سَقَمًا",
+      "arti": "Ya Allah, Tuhan segala manusia, hilangkanlah penyakit ini. Sembuhkanlah ia, hanya Engkaulah yang Maha Menyembuhkan, tidak ada kesembuhan selain kesembuhan-Mu, kesembuhan yang tidak meninggalkan rasa sakit."
+    },
+    {
+      "no": 25,
+      "judul": "Doa Memohon Ampunan (Istighfar)",
+      "arab": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ",
+      "arti": "Aku mohon ampun kepada Allah Yang Maha Agung, yang tiada Tuhan selain Dia, Yang Maha Hidup lagi Maha Berdiri Sendiri, dan aku bertaubat kepada-Nya."
+    },
+    {
+      "no": 26,
+      "judul": "Doa Saat Mengalami Kesulitan",
+      "arab": "اللَّهُمَّ لاَ سَهْلَ إِلاَّ مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
+      "arti": "Ya Allah, tidak ada kemudahan kecuali apa yang Engkau jadikan mudah. Sedang yang sulit bisa Engkau jadikan mudah apabila Engkau menghendaki."
+    },
+    {
+      "no": 27,
+      "judul": "Doa Mohon Perlindungan dari Sifat Buruk",
+      "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْهَرَمِ وَالْبُخْلِ",
+      "arti": "Ya Allah, aku berlindung kepada-Mu dari kelemahan, kemalasan, sifat penakut, pikun, dan sifat kikir."
+    },
+    {
+      "no": 28,
+      "judul": "Doa Ketika Bersin",
+      "arab": "الْحَمْدُ لِلَّهِ",
+      "arti": "Segala puji bagi Allah."
+    },
+    {
+      "no": 29,
+      "judul": "Doa Jawaban Orang yang Mendengar Bersin",
+      "arab": "يَرْحَمُكَ اللَّهُ",
+      "arti": "Semoga Allah memberimu rahmat."
+    },
+    {
+      "no": 30,
+      "judul": "Doa Ketika Marah",
+      "arab": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "arti": "Aku berlindung kepada Allah dari godaan setan yang terkutuk."
+    },
+    {
+      "no": 31,
+      "judul": "Doa Memasuki Pasar",
+      "arab": "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "arti": "Tidak ada Tuhan yang berhak disembah selain Allah semata, tidak ada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya segala puji. Dia yang menghidupkan dan yang mematikan. Dia Maha Hidup dan tidak mati. Di tangan-Nya segala kebaikan dan Dia Maha Kuasa atas segala sesuatu."
+    },
+    {
+      "no": 32,
+      "judul": "Doa Ketika Mendengar Adzan",
+      "arab": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+      "arti": "Ya Allah, Tuhan pemilik panggilan yang sempurna ini dan shalat yang akan didirikan, berilah Muhammad wasilah (kedudukan tinggi) dan keutamaan, dan bangkitkanlah beliau di tempat yang terpuji yang telah Engkau janjikan."
+    },
+    {
+      "no": 33,
+      "judul": "Doa Mohon Ketetapan Iman",
+      "arab": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+      "arti": "Wahai Dzat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu."
+    },
+    {
+      "no": 34,
+      "judul": "Doa Saat Menempuh Ujian",
+      "arab": "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي يَفْقَهُوا قَوْلِي",
+      "arti": "Ya Tuhanku, lapangkanlah dadaku, mudahkanlah urusanku, dan lepaskanlah kekakuan dari lidahku agar mereka mengerti perkataanku."
+    },
+    {
+      "no": 35,
+      "judul": "Doa Masuk Kuburan",
+      "arab": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللهُ بِكُمْ لَاحِقُونَ، أَسْأَلُ اللهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
+      "arti": "Semoga keselamatan tercurah kepada kalian, wahai penghuni kubur, dari orang-orang mukmin dan muslim. Sesungguhnya kami, jika Allah menghendaki, akan menyusul kalian. Aku memohon keselamatan kepada Allah untuk kami dan kalian."
+    },
+    {
+      "no": 36,
+      "judul": "Doa Ketika Mendapatkan Musibah",
+      "arab": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+      "arti": "Sesungguhnya kami adalah milik Allah dan kepada-Nya lah kami kembali. Ya Allah, berilah pahala atas musibah yang menimpaku dan gantilah dengan yang lebih baik darinya."
+    },
+    {
+      "no": 37,
+      "judul": "Doa Sebelum Berhubungan Suami Istri",
+      "arab": "بِسْمِ اللَّهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ، وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا",
+      "arti": "Dengan nama Allah, ya Allah, jauhkanlah kami dari setan dan jauhkanlah setan dari rezeki (anak) yang Engkau anugerahkan kepada kami."
+    },
+    {
+      "no": 38,
+      "judul": "Doa Ketika Anggota Tubuh Sakit",
+      "arab": "بِسْمِ اللَّهِ (3x) أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ (7x)",
+      "arti": "Dengan nama Allah (3x). Aku berlindung kepada Allah dan kekuasaan-Nya dari kejahatan sesuatu yang aku rasakan dan aku khawatirkan (7x)."
+    },
+    {
+      "no": 39,
+      "judul": "Doa Mohon Perlindungan dari Hutang",
+      "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَأَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ وَالْبُخْلِ، وَأَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ وَقَهْرِ الرِّجَالِ",
+      "arti": "Ya Allah, aku berlindung kepada-Mu dari kesusahan dan kesedihan, dari kelemahan dan kemalasan, dari sifat pengecut dan kikir, serta dari lilitan hutang dan kesewenang-wenangan orang lain."
+    },
+    {
+      "no": 40,
+      "judul": "Doa Ketika Memandang Langit",
+      "arab": "رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
+      "arti": "Ya Tuhan kami, tidaklah Engkau menciptakan semua ini sia-sia. Maha Suci Engkau, maka peliharalah kami dari siksa neraka"
+    }  
+  ]
+}
