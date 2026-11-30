@@ -4,277 +4,599 @@
             "no": 1,
             "judul": "Doa Mohon Ampunan Dosa",
             "arab": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي وَإِسْرَافِي فِي أَمْرِي وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي",
-            "arti": "Ya Allah, ampunilah kesalahan, kebodohan dan keterlaluanku dalam segala urusan, dan ampuni pula segala dosa yang Engkau lebih mengetahui daripada aku. (HR. Bukhari & Muslim)"
+            "arti": "Ya Allah, ampunilah kesalahan, kebodohan dan keterlaluanku dalam segala urusan, dan ampuni pula segala dosa yang Engkau lebih mengetahui daripada aku. (HR. Bukhari & Muslim)",
+            "artiEn": "O Allah, forgive my mistakes, my ignorance, and my excesses in all my affairs, and forgive also all sins that You know better than I do. (HR. Bukhari & Muslim)",
+            "artiJa": "アッラーよ、私の過ち、無知、そしてあらゆる事柄における行き過ぎをお赦しください。また、あなたが私よりもよくご存じのすべての罪もお赦しください。（ブハーリー＆ムスリム）",
+            "artiKo": "오 알라, 저의 잘못과 무지와 모든 일에서의 지나침을 용서해 주시고, 당신께서 저보다 더 잘 아시는 모든 죄도 용서해 주소서. (부하리 & 무슬림)",
+            "artiZh": "主啊，求您饶恕我的过错、无知和在一切事务中的过分行为，也饶恕一切您比我更清楚的罪过。（布哈里 & 穆斯林）",
+            "artiFr": "Ô Allah, pardonne mes erreurs, mon ignorance et mes excès dans toutes mes affaires, et pardonne aussi tous les péchés que Tu connais mieux que moi. (HR. Bukhari & Muslim)",
+            "artiDe": "O Allah, vergib mir meine Fehler, meine Unwissenheit und meine Übertreibungen in allen meinen Angelegenheiten, und vergib auch alle Sünden, die Du besser kennst als ich. (HR. Bukhari & Muslim)",
+            "artiIt": "O Allah, perdona i miei errori, la mia ignoranza e i miei eccessi in ogni faccenda, e perdona anche tutti i peccati che Tu conosci meglio di me. (HR. Bukhari & Muslim)"
         },
         {
             "no": 2,
             "judul": "Doa Kebaikan Dunia Akhirat",
             "arab": "اللَّهُمَّ أَصْلِحْ لِى دِينِىَ الَّذِى هُوَ عِصْمَةُ أَمْرِى وَأَصْلِحْ لِى دُنْيَاىَ الَّتِى فِيهَا مَعَاشِى وَأَصْلِحْ لِى آخِرَتِى الَّتِى فِيهَا مَعَادِى وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِى فِى كُلِّ خَيْرٍ وَاجْعَلِ الْمَوْتَ رَاحَةً لِى مِنْ كُلِّ شَرٍّ",
-            "arti": "Ya Allah ya Tuhanku, perbaikilah bagiku agamaku sebagai benteng urusanku; perbaikilah bagiku duniaku yang menjadi tempat kehidupanku; perbaikilah bagiku akhiratku yang menjadi tempat kembaliku! Jadikanlah ya Allah kehidupan ini mempunyai nilai tambah bagiku dalam segala kebaikan dan jadikanlah kematianku sebagai kebebasanku dari segala kejahatan. (HR. Muslim)"
+            "arti": "Ya Allah ya Tuhanku, perbaikilah bagiku agamaku sebagai benteng urusanku; perbaikilah bagiku duniaku yang menjadi tempat kehidupanku; perbaikilah bagiku akhiratku yang menjadi tempat kembaliku! Jadikanlah ya Allah kehidupan ini mempunyai nilai tambah bagiku dalam segala kebaikan dan jadikanlah kematianku sebagai kebebasanku dari segala kejahatan. (HR. Muslim)",
+            "artiEn": "O Allah, my Lord, rectify my religion for me, which is the safeguard of my affairs; rectify my worldly life for me, in which is my livelihood; rectify my Hereafter for me, to which is my return! Make this life an increase for me in all goodness, and make my death a relief for me from all evil. (HR. Muslim)",
+            "artiJa": "アッラーよ、私の主よ、私の宗教を正してください。それは私の事柄の守りです。私の生活の場である現世を正してください。私の帰り先である来世を正してください。アッラーよ、この人生をあらゆる善において私への増加としてください。そして私の死をあらゆる悪からの解放としてください。（ムスリム）",
+            "artiKo": "오 알라, 저의 주님, 저의 모든 일의 보호막인 저의 종교를 바로잡아 주소서. 저의 생계가 있는 현세를 바로잡아 주소서. 저의 귀환처인 내세를 바로잡아 주소서! 이 삶을 모든 선에 있어서 저에게 더함이 되게 하시고, 저의 죽음을 모든 악으로부터의 해방이 되게 하소서. (무슬림)",
+            "artiZh": "主啊，我的主啊，求您为我改善我的宗教，它是我事务的保障；为我改善我的今世，它是我的谋生之地；为我改善我的后世，它是我的归宿！主啊，求您使今生成为我在一切善事上的增益，使我的死亡成为我摆脱一切恶事的解脱。（穆斯林）",
+            "artiFr": "Ô Allah, mon Seigneur, améliore pour moi ma religion qui est la protection de mes affaires ; améliore pour moi ma vie d'ici-bas qui est le lieu de ma subsistance ; améliore pour moi mon au-delà qui est le lieu de mon retour ! Fais de cette vie un accroissement pour moi en tout bien et fais de ma mort un soulagement pour moi de tout mal. (HR. Muslim)",
+            "artiDe": "O Allah, mein Herr, richte für mich meine Religion auf, die der Schutz meiner Angelegenheiten ist; richte für mich mein Diesseits auf, in dem mein Lebensunterhalt liegt; richte für mich mein Jenseits auf, zu dem meine Rückkehr ist! Mache dieses Leben zu einem Zuwachs für mich in allem Guten und mache meinen Tod zu einer Befreiung für mich von allem Bösen. (HR. Muslim)",
+            "artiIt": "O Allah, mio Signore, migliora per me la mia religione che è la protezione dei miei affari; migliora per me la mia vita terrena che è il luogo della mia sussistenza; migliora per me la mia vita futura che è il luogo del mio ritorno! Rendi questa vita un aumento per me in ogni bene e rendi la mia morte una liberazione per me da ogni male. (HR. Muslim)"
         },
         {
             "no": 3,
             "judul": "Doa Memohon Petunjuk, Ketaqwaan, Kifaf, & Kekayaan Hati",
             "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
-            "arti": "Ya Allah, aku meminta kepada-Mu petunjuk, ketakwaan, keterjagaan (dari hal-hal yang tidak halal), dan kekayaan (hati). (HR. Muslim)"
+            "arti": "Ya Allah, aku meminta kepada-Mu petunjuk, ketakwaan, keterjagaan (dari hal-hal yang tidak halal), dan kekayaan (hati). (HR. Muslim)",
+            "artiEn": "O Allah, I ask You for guidance, piety, chastity (protection from unlawful things), and richness (of heart). (HR. Muslim)",
+            "artiJa": "アッラーよ、私はあなたに導き、敬虔さ、清廉さ（ハラームでないものからの保護）、そして心の豊かさを求めます。（ムスリム）",
+            "artiKo": "오 알라, 저는 당신께 인도와 경건함, 정결함(불법한 것으로부터의 보호), 그리고 마음의 풍요를 구합니다. (무슬림)",
+            "artiZh": "主啊，我向您祈求指引、敬畏、贞洁（远离非法事物）和心灵的富足。（穆斯林）",
+            "artiFr": "Ô Allah, je Te demande la guidée, la piété, la chasteté (la protection contre les choses illicites) et la richesse (du cœur). (HR. Muslim)",
+            "artiDe": "O Allah, ich bitte Dich um Rechtleitung, Gottesfurcht, Keuschheit (Schutz vor Unerlaubtem) und Reichtum (des Herzens). (HR. Muslim)",
+            "artiIt": "O Allah, Ti chiedo la guida, la pietà, la castità (protezione dalle cose illecite) e la ricchezza (del cuore). (HR. Muslim)"
         },
         {
             "no": 4,
             "judul": "Doa Memohon Petunjuk dan Kelurusan (Hidayah & Taufik)",
             "arab": "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
-            "arti": "Ya Allah, berilah aku petunjuk dan luruskanlah aku. (HR. Muslim)"
+            "arti": "Ya Allah, berilah aku petunjuk dan luruskanlah aku. (HR. Muslim)",
+            "artiEn": "O Allah, guide me and make me steadfast and upright. (HR. Muslim)",
+            "artiJa": "アッラーよ、私を導き、私を正しくしてください。（ムスリム）",
+            "artiKo": "오 알라, 저를 인도하시고 저를 바르게 하소서. (무슬림)",
+            "artiZh": "主啊，求您引导我，使我端正。（穆斯林）",
+            "artiFr": "Ô Allah, guide-moi et rends-moi droit. (HR. Muslim)",
+            "artiDe": "O Allah, leite mich und mache mich aufrichtig und gerade. (HR. Muslim)",
+            "artiIt": "O Allah, guidami e rendimi retto. (HR. Muslim)"
         },
         {
             "no": 5,
             "judul": "Doa Memohon Keteguhan dalam Petunjuk",
             "arab": "اللَّهُمَّ ثَبِّتْنِي، وَاجْعَلْنِي هَادِيًا مَهْدِيًّا",
-            "arti": "Ya Allah, teguhkanlah diriku, jadikanlah diriku orang yang memberi petunjuk serta yang diberi petunjuk (oleh-Mu). (HR. Bukhari)"
+            "arti": "Ya Allah, teguhkanlah diriku, jadikanlah diriku orang yang memberi petunjuk serta yang diberi petunjuk (oleh-Mu). (HR. Bukhari)",
+            "artiEn": "O Allah, make me firm, and make me one who guides and is guided (by You). (HR. Bukhari)",
+            "artiJa": "アッラーよ、私を堅固にしてください。そして私を導く者であり、導かれる者（あなたによって）としてください。（ブハーリー）",
+            "artiKo": "오 알라, 저를 굳건하게 하시고, 저를 인도하는 자이자 인도받는 자(당신에 의해)가 되게 하소서. (부하리)",
+            "artiZh": "主啊，求您使我坚定，使我成为引导他人并蒙您引导的人。（布哈里）",
+            "artiFr": "Ô Allah, affermis-moi, et fais de moi quelqu'un qui guide et qui est guidé (par Toi). (HR. Bukhari)",
+            "artiDe": "O Allah, festige mich und mache mich zu einem, der leitet und geleitet wird (von Dir). (HR. Bukhari)",
+            "artiIt": "O Allah, rendimi saldo e fa' di me uno che guida ed è guidato (da Te). (HR. Bukhari)"
         },
         {
             "no": 6,
             "judul": "Doa Memohon Ketetapan Hati",
             "arab": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
-            "arti": "Wahai Zat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu. (HR. Tirmidzi)"
+            "arti": "Wahai Zat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu. (HR. Tirmidzi)",
+            "artiEn": "O Turner of hearts, make my heart firm upon Your religion. (HR. Tirmidzi)",
+            "artiJa": "心を変えられる方よ、私の心をあなたの宗教の上に堅固にしてください。（ティルミズィー）",
+            "artiKo": "마음을 뒤집으시는 분이여, 제 마음을 당신의 종교 위에 굳건하게 하소서. (티르미지)",
+            "artiZh": "翻转人心的主啊，求您使我的心坚定于您的宗教之上。（提尔密济）",
+            "artiFr": "Ô Toi qui retournes les cœurs, affermis mon cœur sur Ta religion. (HR. Tirmidzi)",
+            "artiDe": "O Du, der die Herzen wendet, festige mein Herz auf Deiner Religion. (HR. Tirmidzi)",
+            "artiIt": "O Tu che volgi i cuori, rendi saldo il mio cuore sulla Tua religione. (HR. Tirmidzi)"
         },
         {
             "no": 7,
             "judul": "Doa Istikharah (Khusus untuk Memilih)",
             "arab": "اللّٰهُمَّ إِنِّي أَسۡتَخِيرُكَ بِعِلۡمِكَ، وَأَسۡتَقۡدِرُكَ بِقُدۡرَتِكَ، وَأَسۡأَلُكَ مِنۡ فَضۡلِكَ الۡعَظِيمِ، فَإِنَّكَ تَقۡدِرُ وَلَا أَقۡدِرُ، وَتَعۡلَمُ وَلَا أَعۡلَمُ، وَأَنۡتَ عَلَّامُ الۡغُيُوبِ",
-            "arti": "Ya Allah, sesungguhnya aku meminta pilihan-Mu dengan ilmu-Mu, aku meminta kepada-Mu agar diberi kemampuan dengan kemampuan-Mu, aku meminta keutamaan-Mu yang sangat agung, karena sesungguhnya Engkau Maha Kuasa sementara aku tidak kuasa, Engkau Maha Mengetahui sementara aku tidak mengetahui, dan Engkau Maha Mengetahui segala yang gaib. (HR. Bukhari)"
+            "arti": "Ya Allah, sesungguhnya aku meminta pilihan-Mu dengan ilmu-Mu, aku meminta kepada-Mu agar diberi kemampuan dengan kemampuan-Mu, aku meminta keutamaan-Mu yang sangat agung, karena sesungguhnya Engkau Maha Kuasa sementara aku tidak kuasa, Engkau Maha Mengetahui sementara aku tidak mengetahui, dan Engkau Maha Mengetahui segala yang gaib. (HR. Bukhari)",
+            "artiEn": "O Allah, indeed I seek Your choice by Your knowledge, I seek ability from You by Your power, and I ask You for Your immense bounty, for indeed You are All-Powerful while I have no power, You are All-Knowing while I do not know, and You are the Knower of all that is unseen. (HR. Bukhari)",
+            "artiJa": "アッラーよ、まことに私はあなたの知識によってあなたの選択を求めます。あなたの能力によって能力を求めます。あなたの偉大な恵みを求めます。まことにあなたは全能であり、私には力がありません。あなたは全知であり、私は知りません。そしてあなたは見えざるものすべてを知る方です。（ブハーリー）",
+            "artiKo": "오 알라, 참으로 저는 당신의 지식으로 당신의 선택을 구하고, 당신의 능력으로 능력을 구하며, 당신의 위대한 은혜를 구합니다. 참으로 당신은 전능하시나 저는 힘이 없고, 당신은 전지하시나 저는 알지 못하며, 당신은 보이지 않는 모든 것을 아시는 분이십니다. (부하리)",
+            "artiZh": "主啊，我确实以您的知识求您为我选择，以您的能力求您赐我能力，并求您伟大的恩惠，因为您是全能的，而我无能；您是全知的，而我无知；您是全知幽玄的主。（布哈里）",
+            "artiFr": "Ô Allah, en vérité je Te demande de choisir pour moi par Ta science, je Te demande la capacité par Ta puissance, et je Te demande de Ton immense faveur, car en vérité Tu es Tout-Puissant alors que je n'ai aucun pouvoir, Tu es Omniscient alors que je ne sais pas, et Tu es le Connaisseur de tout l'invisible. (HR. Bukhari)",
+            "artiDe": "O Allah, wahrlich ich bitte Dich um Deine Wahl durch Dein Wissen, ich bitte Dich um Befähigung durch Deine Macht, und ich bitte Dich um Deine gewaltige Gunst, denn wahrlich Du bist Allmächtig, während ich keine Macht habe, Du bist Allwissend, während ich nicht weiß, und Du bist der Kenner alles Verborgenen. (HR. Bukhari)",
+            "artiIt": "O Allah, in verità Ti chiedo la Tua scelta con la Tua conoscenza, Ti chiedo la capacità con la Tua potenza, e Ti chiedo la Tua immensa grazia, perché in verità Tu sei Onnipotente mentre io non ho potere, Tu sei Onnisciente mentre io non so, e Tu sei il Conoscitore di tutto ciò che è invisibile. (HR. Bukhari)"
         },
         {
             "no": 8,
             "judul": "Doa Mohon Curahan Rahmat & Ampunan",
             "arab": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي إِنَّكَ أَنْتَ الغَفُورُ الرَّحِيمُ",
-            "arti": "Ya Allah, aku telah banyak berbuat zhalim terhadap diriku sendiri, dan tidak ada yang dapat mengampuni dosa kecuali Engkau, maka curahkanlah ampunan dan belas kasih kepadaku dari sisi-Mu. Sungguh Engkau Maha Pengampun lagi Maha Penyayang. (HR. Bukhari & Muslim)"
+            "arti": "Ya Allah, aku telah banyak berbuat zhalim terhadap diriku sendiri, dan tidak ada yang dapat mengampuni dosa kecuali Engkau, maka curahkanlah ampunan dan belas kasih kepadaku dari sisi-Mu. Sungguh Engkau Maha Pengampun lagi Maha Penyayang. (HR. Bukhari & Muslim)",
+            "artiEn": "O Allah, I have greatly wronged myself, and none can forgive sins except You, so bestow upon me forgiveness and mercy from Yourself. Indeed, You are the Most Forgiving, the Most Merciful. (HR. Bukhari & Muslim)",
+            "artiJa": "アッラーよ、私は自分自身に大いに不正を働きました。あなた以外に罪を赦すことのできる方はいません。ですから、あなたの御許からの赦しと慈悲を私に注いでください。まことにあなたは最も赦す方、最も慈悲深い方です。（ブハーリー＆ムスリム）",
+            "artiKo": "오 알라, 저는 제 자신에게 크게 잘못을 저질렀고, 당신 외에는 죄를 용서할 수 있는 분이 없습니다. 그러니 당신께로부터 오는 용서와 자비를 저에게 베풀어 주소서. 참으로 당신은 가장 용서하시는 분, 가장 자비로우신 분이십니다. (부하리 & 무슬림)",
+            "artiZh": "主啊，我已严重亏待了自己，除您之外无人能饶恕罪过，求您从您那里赐予我饶恕和怜悯。您确是最宽恕的，最仁慈的。（布哈里 & 穆斯林）",
+            "artiFr": "Ô Allah, je me suis fait beaucoup de tort à moi-même, et nul ne pardonne les péchés si ce n'est Toi, alors accorde-moi un pardon et une miséricorde venant de Toi. En vérité, Tu es le Très Pardonneur, le Très Miséricordieux. (HR. Bukhari & Muslim)",
+            "artiDe": "O Allah, ich habe mir selbst großes Unrecht getan, und niemand kann Sünden vergeben außer Dir, so gewähre mir Vergebung und Barmherzigkeit von Dir. Wahrlich, Du bist der Allvergebende, der Barmherzigste. (HR. Bukhari & Muslim)",
+            "artiIt": "O Allah, ho fatto molto torto a me stesso, e nessuno può perdonare i peccati all'infuori di Te, perciò effondi su di me perdono e misericordia da parte Tua. In verità Tu sei il Perdonatore per eccellenza, il Misericordioso. (HR. Bukhari & Muslim)"
         },
         {
             "no": 9,
             "judul": "Doa Memohon Surga",
             "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ",
-            "arti": "Ya Allah, aku memohon kepada-Mu surga. (HR. Abu Dawud)"
+            "arti": "Ya Allah, aku memohon kepada-Mu surga. (HR. Abu Dawud)",
+            "artiEn": "O Allah, I ask You for Paradise. (HR. Abu Dawud)",
+            "artiJa": "アッラーよ、私はあなたに天国を求めます。（アブー・ダーウード）",
+            "artiKo": "오 알라, 저는 당신께 천국을 구합니다. (아부 다우드)",
+            "artiZh": "主啊，我向您祈求天堂。（艾布·达乌德）",
+            "artiFr": "Ô Allah, je Te demande le Paradis. (HR. Abu Dawud)",
+            "artiDe": "O Allah, ich bitte Dich um das Paradies. (HR. Abu Dawud)",
+            "artiIt": "O Allah, Ti chiedo il Paradiso. (HR. Abu Dawud)"
         },
         {
             "no": 10,
             "judul": "Doa Berlindung dari Neraka",
             "arab": "اللَّهُمَّ أَجِرْنِي مِنَ النَّارِ",
-            "arti": "Ya Allah, lindungilah aku dari api neraka. (HR. Abu Dawud)"
+            "arti": "Ya Allah, lindungilah aku dari api neraka. (HR. Abu Dawud)",
+            "artiEn": "O Allah, protect me from the Fire of Hell. (HR. Abu Dawud)",
+            "artiJa": "アッラーよ、私を地獄の火から守ってください。（アブー・ダーウード）",
+            "artiKo": "오 알라, 저를 지옥불로부터 보호해 주소서. (아부 다우드)",
+            "artiZh": "主啊，求您保护我免受火狱之火。（艾布·达乌德）",
+            "artiFr": "Ô Allah, protège-moi du feu de l'Enfer. (HR. Abu Dawud)",
+            "artiDe": "O Allah, beschütze mich vor dem Feuer der Hölle. (HR. Abu Dawud)",
+            "artiIt": "O Allah, proteggimi dal fuoco dell'Inferno. (HR. Abu Dawud)"
         },
         {
             "no": 11,
             "judul": "Doa Mohon Perlindungan dari Kesedihan",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari kesedihan dan kegelisahan. (HR. Bukhari)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari kesedihan dan kegelisahan. (HR. Bukhari)",
+            "artiEn": "O Allah, I seek refuge in You from sorrow and anxiety. (HR. Bukhari)",
+            "artiJa": "アッラーよ、私は悲しみと不安からあなたに庇護を求めます。（ブハーリー）",
+            "artiKo": "오 알라, 저는 슬픔과 불안으로부터 당신께 피난을 구합니다. (부하리)",
+            "artiZh": "主啊，我求您庇护我免于忧愁和焦虑。（布哈里）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre le chagrin et l'anxiété. (HR. Bukhari)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor Kummer und Sorge. (HR. Bukhari)",
+            "artiIt": "O Allah, cerco rifugio in Te dalla tristezza e dall'ansia. (HR. Bukhari)"
         },
         {
             "no": 12,
             "judul": "Doa Memohon Ilmu yang Bermanfaat",
             "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
-            "arti": "Ya Allah, aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang baik, dan amal yang diterima. (HR. Ibnu Majah)"
+            "arti": "Ya Allah, aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang baik, dan amal yang diterima. (HR. Ibnu Majah)",
+            "artiEn": "O Allah, I ask You for beneficial knowledge, good provision, and accepted deeds. (HR. Ibnu Majah)",
+            "artiJa": "アッラーよ、私はあなたに有益な知識、良い糧、そして受け入れられる行いを求めます。（イブン・マージャ）",
+            "artiKo": "오 알라, 저는 당신께 유익한 지식과 좋은 양식, 그리고 받아들여지는 선행을 구합니다. (이븐 마자)",
+            "artiZh": "主啊，我向您祈求有益的知识、美好的给养和被接受的善功。（伊本·马哲）",
+            "artiFr": "Ô Allah, je Te demande une science utile, une subsistance bonne et des œuvres acceptées. (HR. Ibnu Majah)",
+            "artiDe": "O Allah, ich bitte Dich um nützliches Wissen, gute Versorgung und angenommene Taten. (HR. Ibnu Majah)",
+            "artiIt": "O Allah, Ti chiedo conoscenza utile, sostentamento buono e opere accettate. (HR. Ibnu Majah)"
         },
         {
             "no": 13,
             "judul": "Doa Memohon Kesehatan",
             "arab": "اللَّهُمَّ عَافِنِي فِي بَدَنِي وَعَافِنِي فِي سَمْعِي وَعَافِنِي فِي بَصَرِي",
-            "arti": "Ya Allah, sehatkanlah badanku, pendengaranku, dan penglihatanku. (HR. Abu Dawud)"
+            "arti": "Ya Allah, sehatkanlah badanku, pendengaranku, dan penglihatanku. (HR. Abu Dawud)",
+            "artiEn": "O Allah, grant health to my body, my hearing, and my sight. (HR. Abu Dawud)",
+            "artiJa": "アッラーよ、私の体、私の聴覚、そして私の視覚に健康をお与えください。（アブー・ダーウード）",
+            "artiKo": "오 알라, 제 몸과 청각과 시각에 건강을 주소서. (아부 다우드)",
+            "artiZh": "主啊，求您使我的身体、听觉和视觉健康。（艾布·达乌德）",
+            "artiFr": "Ô Allah, accorde la santé à mon corps, à mon ouïe et à ma vue. (HR. Abu Dawud)",
+            "artiDe": "O Allah, schenke meinem Körper, meinem Gehör und meinem Augenlicht Gesundheit. (HR. Abu Dawud)",
+            "artiIt": "O Allah, concedi salute al mio corpo, al mio udito e alla mia vista. (HR. Abu Dawud)"
         },
         {
             "no": 14,
             "judul": "Doa Perlindungan dari Kejahatan",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari keburukan apa yang telah aku lakukan dan yang belum aku lakukan. (HR. Muslim)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari keburukan apa yang telah aku lakukan dan yang belum aku lakukan. (HR. Muslim)",
+            "artiEn": "O Allah, I seek refuge in You from the evil of what I have done and the evil of what I have not done. (HR. Muslim)",
+            "artiJa": "アッラーよ、私は私がしたことの悪と、私がしていないことの悪からあなたに庇護を求めます。（ムスリム）",
+            "artiKo": "오 알라, 저는 제가 행한 것의 악과 행하지 않은 것의 악으로부터 당신께 피난을 구합니다. (무슬림)",
+            "artiZh": "主啊，我求您庇护我免于我已做之事的恶和我未做之事的恶。（穆斯林）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre le mal de ce que j'ai fait et le mal de ce que je n'ai pas fait. (HR. Muslim)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor dem Übel dessen, was ich getan habe, und vor dem Übel dessen, was ich nicht getan habe. (HR. Muslim)",
+            "artiIt": "O Allah, cerco rifugio in Te dal male di ciò che ho fatto e dal male di ciò che non ho fatto. (HR. Muslim)"
         },
         {
             "no": 15,
             "judul": "Doa Perlindungan dari Keburukan",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
-            "arti": "Ya Allah, sesungguhnya aku berlindung kepada-Mu dari hilangnya nikmat-Mu, berubahnya kesehatan yang Engkau anugerahkan, siksa-Mu yang datang tiba-tiba, dan dari segala kemurkaan-Mu. (HR. Muslim)"
+            "arti": "Ya Allah, sesungguhnya aku berlindung kepada-Mu dari hilangnya nikmat-Mu, berubahnya kesehatan yang Engkau anugerahkan, siksa-Mu yang datang tiba-tiba, dan dari segala kemurkaan-Mu. (HR. Muslim)",
+            "artiEn": "O Allah, indeed I seek refuge in You from the loss of Your blessing, the change of the well-being You have granted, Your sudden punishment, and all of Your wrath. (HR. Muslim)",
+            "artiJa": "アッラーよ、まことに私は、あなたの恵みが失われること、あなたが授けた健康が変わること、あなたの突然の罰、そしてあなたのすべての怒りから、あなたに庇護を求めます。（ムスリム）",
+            "artiKo": "오 알라, 참으로 저는 당신의 은혜가 사라지는 것과 당신이 베푸신 안녕이 변하는 것, 당신의 갑작스러운 벌, 그리고 당신의 모든 진노로부터 당신께 피난을 구합니다. (무슬림)",
+            "artiZh": "主啊，我确实求您庇护我免于失去您的恩典、您所赐的安康改变、您突如其来的惩罚和您的一切愤怒。（穆斯林）",
+            "artiFr": "Ô Allah, en vérité je cherche refuge auprès de Toi contre la disparition de Ton bienfait, le changement du bien-être que Tu m'as accordé, Ton châtiment soudain, et toute Ta colère. (HR. Muslim)",
+            "artiDe": "O Allah, wahrlich ich suche Zuflucht bei Dir vor dem Verlust Deiner Gnade, vor der Veränderung des Wohlergehens, das Du mir gewährt hast, vor Deiner plötzlichen Strafe und vor all Deinem Zorn. (HR. Muslim)",
+            "artiIt": "O Allah, in verità cerco rifugio in Te dalla perdita della Tua grazia, dal cambiamento del benessere che mi hai concesso, dalla Tua punizione improvvisa e da tutta la Tua ira. (HR. Muslim)"
         },
         {
             "no": 16,
             "judul": "Doa Mohon Kecukupan",
             "arab": "اللَّهُمَّ اكْفِنِى بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِى بِفَضْلِكَ عَمَّنْ سِوَاكَ",
-            "arti": "Ya Allah cukupkanlah aku dengan yang halal dan jauhkanlah aku dari yang haram, dan cukupkanlah aku dengan karunia-Mu dari bergantung pada selain-Mu. (HR. Tirmidzi)"
+            "arti": "Ya Allah cukupkanlah aku dengan yang halal dan jauhkanlah aku dari yang haram, dan cukupkanlah aku dengan karunia-Mu dari bergantung pada selain-Mu. (HR. Tirmidzi)",
+            "artiEn": "O Allah, suffice me with what is lawful and keep me away from what is unlawful, and enrich me by Your bounty so that I need no one besides You. (HR. Tirmidzi)",
+            "artiJa": "アッラーよ、ハラールなもので私を十分に満たし、ハラームなものから私を遠ざけてください。そしてあなたの恵みによって、あなた以外の誰にも頼らないよう私を豊かにしてください。（ティルミズィー）",
+            "artiKo": "오 알라, 합법한 것으로 저를 충분하게 하시고 불법한 것으로부터 저를 멀리하게 하시며, 당신의 은혜로 저를 풍요롭게 하시어 당신 외의 누구에게도 의지하지 않게 하소서. (티르미지)",
+            "artiZh": "主啊，求您以合法的事物使我满足，使我远离非法事物，并以您的恩惠使我富足，使我不依赖除您之外的任何人。（提尔密济）",
+            "artiFr": "Ô Allah, contente-moi de ce qui est licite et éloigne-moi de ce qui est illicite, et enrichis-moi par Ta faveur au point de ne dépendre de personne d'autre que Toi. (HR. Tirmidzi)",
+            "artiDe": "O Allah, genüge mir mit dem Erlaubten und halte mich fern vom Verbotenen, und mache mich durch Deine Gunst reich, sodass ich niemanden außer Dir brauche. (HR. Tirmidzi)",
+            "artiIt": "O Allah, bastami con ciò che è lecito e tienimi lontano da ciò che è illecito, e arricchiscimi con la Tua grazia così da non dipendere da nessuno all'infuori di Te. (HR. Tirmidzi)"
         },
         {
             "no": 17,
             "judul": "Doa Mohon Terbebas dari Hutang",
             "arab": "اللَّهُمَّ إِنِّى أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari berbuat dosa dan sulitnya utang. (HR. Bukhari & Muslim)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari berbuat dosa dan sulitnya utang. (HR. Bukhari & Muslim)",
+            "artiEn": "O Allah, I seek refuge in You from sinning and from the burden of debt. (HR. Bukhari & Muslim)",
+            "artiJa": "アッラーよ、私は罪を犯すことと、借金の重荷からあなたに庇護を求めます。（ブハーリー＆ムスリム）",
+            "artiKo": "오 알라, 저는 죄를 짓는 것과 빚의 무거움으로부터 당신께 피난을 구합니다. (부하리 & 무슬림)",
+            "artiZh": "主啊，我求您庇护我免于犯罪和债务的重压。（布哈里 & 穆斯林）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre le péché et le fardeau de la dette. (HR. Bukhari & Muslim)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor dem Sündigen und vor der Last der Schulden. (HR. Bukhari & Muslim)",
+            "artiIt": "O Allah, cerco rifugio in Te dal peccato e dal peso del debito. (HR. Bukhari & Muslim)"
         },
         {
             "no": 18,
             "judul": "Doa Meminta Panjang Umur dan Banyak Harta",
             "arab": "اللَّهُمَّ أكْثِرْ مَالِي، وَوَلَدِي، وَبَارِكْ لِي فِيمَا أعْطَيْتَنِي وَأطِلْ حَيَاتِي عَلَى طَاعَتِكَ، وَأحْسِنْ عَمَلِي وَاغْفِرْ لِي",
-            "arti": "Ya Allah perbanyaklah harta dan anakku serta berkahilah karunia yang Engkau beri. Panjangkanlah umurku dalam ketaatan pada-Mu dan baguskanlah amalku serta ampunilah dosa-dosaku. (HR. Bukhari & Muslim)"
+            "arti": "Ya Allah perbanyaklah harta dan anakku serta berkahilah karunia yang Engkau beri. Panjangkanlah umurku dalam ketaatan pada-Mu dan baguskanlah amalku serta ampunilah dosa-dosaku. (HR. Bukhari & Muslim)",
+            "artiEn": "O Allah, increase my wealth and my children, and bless what You have given me. Prolong my life in obedience to You, make my deeds good, and forgive my sins. (HR. Bukhari & Muslim)",
+            "artiJa": "アッラーよ、私の財産と子どもを増やし、あなたが私に与えたものに祝福を与えてください。あなたへの服従の中で私の命を長くし、私の行いを良くし、私の罪をお赦しください。（ブハーリー＆ムスリム）",
+            "artiKo": "오 알라, 저의 재산과 자녀를 늘려 주시고, 당신께서 저에게 주신 것에 축복해 주소서. 당신께 순종하는 가운데 저의 생명을 길게 하시고, 저의 행실을 좋게 하시며, 저의 죄를 용서해 주소서. (부하리 & 무슬림)",
+            "artiZh": "主啊，求您增加我的财富和子女，并赐福您所赐予我的。求您使我在顺从您的情况下长寿，使我的行为优良，并饶恕我的罪过。（布哈里 & 穆斯林）",
+            "artiFr": "Ô Allah, multiplie mes biens et mes enfants et bénis ce que Tu m'as donné. Prolonge ma vie dans l'obéissance envers Toi, rends mes œuvres bonnes et pardonne mes péchés. (HR. Bukhari & Muslim)",
+            "artiDe": "O Allah, vermehre meinen Besitz und meine Kinder und segne, was Du mir gegeben hast. Verlängere mein Leben im Gehorsam Dir gegenüber, mache meine Taten gut und vergib mir meine Sünden. (HR. Bukhari & Muslim)",
+            "artiIt": "O Allah, aumenta i miei beni e i miei figli e benedici ciò che mi hai dato. Prolunga la mia vita nell'obbedienza a Te, rendi buone le mie opere e perdona i miei peccati. (HR. Bukhari & Muslim)"
         },
         {
             "no": 19,
             "judul": "Doa Keselamatan dari Penyakit & Bencana",
             "arab": "اللَّهُمَّ إنِّيْ أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
-            "arti": "Ya Allah, aku memohon kepada-Mu keselamatan dari segala penyakit dan bencana, di dunia dan di akhirat. (HR. Tirmidzi & Ahmad)"
+            "arti": "Ya Allah, aku memohon kepada-Mu keselamatan dari segala penyakit dan bencana, di dunia dan di akhirat. (HR. Tirmidzi & Ahmad)",
+            "artiEn": "O Allah, I ask You for safety from all illness and calamity, in this world and in the Hereafter. (HR. Tirmidzi & Ahmad)",
+            "artiJa": "アッラーよ、私はあなたに現世と来世におけるあらゆる病気と災難からの安全を求めます。（ティルミズィー＆アフマド）",
+            "artiKo": "오 알라, 저는 현세와 내세에서 모든 질병과 재난으로부터의 안전을 당신께 구합니다. (티르미지 & 아흐마드)",
+            "artiZh": "主啊，我向您祈求今世和后世免于一切疾病和灾难的平安。（提尔密济 & 艾哈迈德）",
+            "artiFr": "Ô Allah, je Te demande le salut contre toute maladie et tout malheur, dans ce monde et dans l'au-delà. (HR. Tirmidzi & Ahmad)",
+            "artiDe": "O Allah, ich bitte Dich um Bewahrung vor aller Krankheit und allem Unglück, im Diesseits und im Jenseits. (HR. Tirmidzi & Ahmad)",
+            "artiIt": "O Allah, Ti chiedo la salvezza da ogni malattia e calamità, in questo mondo e nell'Aldilà. (HR. Tirmidzi & Ahmad)"
         },
         {
             "no": 20,
             "judul": "Doa Memohon Kebaikan",
             "arab": "اللَّهُمَّ إِنَّا نَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ، وَنَعُوذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ، وَأَنْتَ الْمُسْتَعَانُ ، وَعَلَيْكَ الْبَلَاغُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
-            "arti": "Ya Allah, kami meminta kepada-Mu dari setiap kebaikan yang diminta oleh nabi-Mu Muhammad Saw, dan aku berlindung kepada-Mu dari setiap keburukan yang diminta oleh nabi-Mu Muhammad Saw, Engkaulah yang diminta pertolongan dan kepada-Mu lah kami menyampaikan. Tiada daya untuk menghindari maksiat dan tiada kekuatan untuk menjalankan ketaatan, kecuali dengan pertolongan Allah. (HR. Bukhari & Ibnu Majah)"
+            "arti": "Ya Allah, kami meminta kepada-Mu dari setiap kebaikan yang diminta oleh nabi-Mu Muhammad Saw, dan aku berlindung kepada-Mu dari setiap keburukan yang diminta oleh nabi-Mu Muhammad Saw, Engkaulah yang diminta pertolongan dan kepada-Mu lah kami menyampaikan. Tiada daya untuk menghindari maksiat dan tiada kekuatan untuk menjalankan ketaatan, kecuali dengan pertolongan Allah. (HR. Bukhari & Ibnu Majah)",
+            "artiEn": "O Allah, we ask You for every good that Your Prophet Muhammad, peace and blessings be upon him, asked You for, and we seek refuge in You from every evil from which Your Prophet Muhammad, peace and blessings be upon him, sought refuge. You are the One whose help is sought, and to You belongs the conveying. There is no power to avoid disobedience and no strength to perform obedience except with Allah's help. (HR. Bukhari & Ibnu Majah)",
+            "artiJa": "アッラーよ、私たちはあなたの預言者ムハンマド（彼に平安と祝福あれ）があなたに求めたすべての善をあなたに求めます。そしてあなたの預言者ムハンマド（彼に平安と祝福あれ）が庇護を求めたすべての悪からあなたに庇護を求めます。助けを求めるべきはあなたであり、伝達はあなたに属します。罪を避ける力も、服従を行う力も、アッラーの助けなしにはありません。（ブハーリー＆イブン・マージャ）",
+            "artiKo": "오 알라, 우리는 당신의 예언자 무함마드(그에게 평화와 축복이 있기를)께서 당신께 구하신 모든 선을 당신께 구하고, 당신의 예언자 무함마드(그에게 평화와 축복이 있기를)께서 피난을 구하신 모든 악으로부터 당신께 피난을 구합니다. 도움은 당신께 구하는 것이며, 전달은 당신께 속합니다. 불복종을 피할 힘도, 복종을 행할 힘도 알라의 도움 없이는 없습니다. (부하리 & 이븐 마자)",
+            "artiZh": "主啊，我们向您祈求您的先知穆罕默德（愿主赐他平安和祝福）向您祈求过的一切善，并求您庇护我们免于您的先知穆罕默德（愿主赐他平安和祝福）求庇护过的一切恶。您是被求助者，传达归于您。没有力量躲避罪恶，也没有力量履行顺从，除非凭借安拉的帮助。（布哈里 & 伊本·马哲）",
+            "artiFr": "Ô Allah, nous Te demandons tout le bien que Ton Prophète Muhammad, que la paix et les bénédictions soient sur lui, T'a demandé, et nous cherchons refuge auprès de Toi contre tout le mal contre lequel Ton Prophète Muhammad, que la paix et les bénédictions soient sur lui, a cherché refuge. C'est Toi dont on implore le secours, et à Toi revient la transmission. Il n'y a aucune force pour éviter la désobéissance ni aucune puissance pour accomplir l'obéissance, si ce n'est avec l'aide d'Allah. (HR. Bukhari & Ibnu Majah)",
+            "artiDe": "O Allah, wir bitten Dich um alles Gute, um das Dein Prophet Muhammad, Friede und Segen seien auf ihm, Dich gebeten hat, und wir suchen Zuflucht bei Dir vor allem Bösen, vor dem Dein Prophet Muhammad, Friede und Segen seien auf ihm, Zuflucht gesucht hat. Du bist derjenige, dessen Hilfe erfleht wird, und Dir obliegt die Verkündigung. Es gibt keine Kraft, Ungehorsam zu vermeiden, und keine Stärke, Gehorsam zu leisten, außer mit Allahs Hilfe. (HR. Bukhari & Ibnu Majah)",
+            "artiIt": "O Allah, Ti chiediamo ogni bene che il Tuo Profeta Muhammad, la pace e le benedizioni siano su di lui, Ti ha chiesto, e cerchiamo rifugio in Te da ogni male da cui il Tuo Profeta Muhammad, la pace e le benedizioni siano su di lui, ha cercato rifugio. Tu sei Colui al quale si chiede aiuto e a Te spetta la trasmissione. Non c'è forza per evitare la disobbedienza né potere per compiere l'obbedienza, se non con l'aiuto di Allah. (HR. Bukhari & Ibnu Majah)"
         },
         {
             "no": 21,
             "judul": "Doa Taubat Nasuha",
             "arab": "رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ",
-            "arti": "Ya Allah, ampuni dosa ku dan terimalah taubat ku. Sesungguhnya Engkau maha penerima taubat dan maha pengampun. (HR. Abu Dawud)"
+            "arti": "Ya Allah, ampuni dosa ku dan terimalah taubat ku. Sesungguhnya Engkau maha penerima taubat dan maha pengampun. (HR. Abu Dawud)",
+            "artiEn": "O Allah, forgive my sins and accept my repentance. Indeed, You are the Most Accepting of repentance and the Most Forgiving. (HR. Abu Dawud)",
+            "artiJa": "アッラーよ、私の罪をお赦しください、私の悔い改めを受け入れてください。まことにあなたは最も悔い改めを受け入れる方、最も赦す方です。（アブー・ダーウード）",
+            "artiKo": "오 알라, 저의 죄를 용서하시고 저의 회개를 받아 주소서. 참으로 당신은 가장 회개를 받아들이시는 분, 가장 용서하시는 분이십니다. (아부 다우드)",
+            "artiZh": "主啊，求您饶恕我的罪过，接受我的忏悔。您确是最接受忏悔的，最宽恕的。（艾布·达乌德）",
+            "artiFr": "Ô Allah, pardonne mes péchés et accepte mon repentir. En vérité, Tu es Celui qui accepte le plus le repentir et le Plus Pardonneur. (HR. Abu Dawud)",
+            "artiDe": "O Allah, vergib mir meine Sünden und nimm meine Reue an. Wahrlich, Du bist derjenige, der die Reue am meisten annimmt und der Allvergebende. (HR. Abu Dawud)",
+            "artiIt": "O Allah, perdona i miei peccati e accetta il mio pentimento. In verità Tu sei Colui che accetta maggiormente il pentimento e il Perdonatore per eccellenza. (HR. Abu Dawud)"
         },
         {
             "no": 22,
             "judul": "Doa Memohon Pengetahuan Agama",
             "arab": "اللَّهُمَّ فَقِّهْنِي فِي الدِّيْنِ",
-            "arti": "Ya Allah, berilah aku pengetahuan tentang agama. (HR. Nasa'i & Abu Dawud)"
+            "arti": "Ya Allah, berilah aku pengetahuan tentang agama. (HR. Nasa'i & Abu Dawud)",
+            "artiEn": "O Allah, grant me understanding of the religion. (HR. Nasa'i & Abu Dawud)",
+            "artiJa": "アッラーよ、私に宗教の理解をお与えください。（ナサーイー＆アブー・ダーウード）",
+            "artiKo": "오 알라, 저에게 종교에 대한 이해를 주소서. (나사이다 & 아부 다우드)",
+            "artiZh": "主啊，求您赐我对宗教的理解。（奈萨仪 & 艾布·达乌德）",
+            "artiFr": "Ô Allah, accorde-moi la compréhension de la religion. (HR. Nasa'i & Abu Dawud)",
+            "artiDe": "O Allah, schenke mir Verständnis für die Religion. (HR. Nasa'i & Abu Dawud)",
+            "artiIt": "O Allah, concedimi la comprensione della religione. (HR. Nasa'i & Abu Dawud)"
         },
         {
             "no": 23,
             "judul": "Doa Berlindung dari Keburukan Diri",
             "arab": "اللَّهُمَّ أَلْهِمْنِي رُشْدِي وَأَعِذْنِي مِنْ شَرِّ نَفْسِي",
-            "arti": "Ya Allah, ilhamkan kepada saya petunjuk kebenaran, lindungi saya dari keburukan diri sendiri. (HR. Ahmad & Tirmidzi)"
+            "arti": "Ya Allah, ilhamkan kepada saya petunjuk kebenaran, lindungi saya dari keburukan diri sendiri. (HR. Ahmad & Tirmidzi)",
+            "artiEn": "O Allah, inspire me with right guidance, protect me from the evil of my own self. (HR. Ahmad & Tirmidzi)",
+            "artiJa": "アッラーよ、私に正しい導きを授け、私自身の悪から私を守ってください。（アフマド＆ティルミズィー）",
+            "artiKo": "오 알라, 저에게 올바른 인도를 일깨워 주시고, 제 자신의 악으로부터 저를 보호해 주소서. (아흐마드 & 티르미지)",
+            "artiZh": "主啊，求您启示我正确的指引，保护我免于我自身的恶。（艾哈迈德 & 提尔密济）",
+            "artiFr": "Ô Allah, inspire-moi la bonne guidance, protège-moi du mal de mon propre moi. (HR. Ahmad & Tirmidzi)",
+            "artiDe": "O Allah, gib mir die Eingebung zur rechten Führung, beschütze mich vor dem Bösen meines eigenen Selbst. (HR. Ahmad & Tirmidzi)",
+            "artiIt": "O Allah, ispirami la retta guida, proteggimi dal male del mio stesso io. (HR. Ahmad & Tirmidzi)"
         },
         {
             "no": 24,
             "judul": "Doa Mohon Perlindungan dari Fitnah Dajjal",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari fitnah Dajjal. (HR. Bukhari & Muslim)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari fitnah Dajjal. (HR. Bukhari & Muslim)",
+            "artiEn": "O Allah, I seek refuge in You from the trial of the Dajjal. (HR. Bukhari & Muslim)",
+            "artiJa": "アッラーよ、私はダッジャールの試練からあなたに庇護を求めます。（ブハーリー＆ムスリム）",
+            "artiKo": "오 알라, 저는 다잘의 시련으로부터 당신께 피난을 구합니다. (부하리 & 무슬림)",
+            "artiZh": "主啊，我求您庇护我免于达加勒的考验。（布哈里 & 穆斯林）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre l'épreuve du Dajjal. (HR. Bukhari & Muslim)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor der Versuchung des Dajjal. (HR. Bukhari & Muslim)",
+            "artiIt": "O Allah, cerco rifugio in Te dalla prova del Dajjal. (HR. Bukhari & Muslim)"
         },
         {
             "no": 25,
             "judul": "Doa Mohon Perlindungan dari Azab Kubur",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari azab kubur. (HR. Bukhari & Muslim)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari azab kubur. (HR. Bukhari & Muslim)",
+            "artiEn": "O Allah, I seek refuge in You from the punishment of the grave. (HR. Bukhari & Muslim)",
+            "artiJa": "アッラーよ、私は墓の懲罰からあなたに庇護を求めます。（ブハーリー＆ムスリム）",
+            "artiKo": "오 알라, 저는 무덤의 벌로부터 당신께 피난을 구합니다. (부하리 & 무슬림)",
+            "artiZh": "主啊，我求您庇护我免于坟墓的刑罚。（布哈里 & 穆斯林）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre le châtiment de la tombe. (HR. Bukhari & Muslim)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor der Strafe des Grabes. (HR. Bukhari & Muslim)",
+            "artiIt": "O Allah, cerco rifugio in Te dal castigo della tomba. (HR. Bukhari & Muslim)"
         },
         {
             "no": 26,
             "judul": "Doa sebelum berhubungan Intim (Suami & Istri)",
             "arab": "بِسْمِ اللَّهِ, اَللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا",
-            "arti": "Dengan menyebut nama Allah, ya Allah jauhkanlah kami dari setan dan jauhkanlah setan dari rezeki yang Engkau berikan kepada kami (yaitu anak). (HR. Bukhari)"
+            "arti": "Dengan menyebut nama Allah, ya Allah jauhkanlah kami dari setan dan jauhkanlah setan dari rezeki yang Engkau berikan kepada kami (yaitu anak). (HR. Bukhari)",
+            "artiEn": "In the name of Allah, O Allah, keep Satan away from us and keep Satan away from the provision You grant us (i.e., children). (HR. Bukhari)",
+            "artiJa": "アッラーの御名において、アッラーよ、私たちをシャイターンから遠ざけ、あなたが私たちに与えてくださる恵み（すなわち子ども）からシャイターンを遠ざけてください。（ブハーリー）",
+            "artiKo": "알라의 이름으로, 오 알라, 사탄을 저희로부터 멀리하게 하시고, 당신께서 저희에게 주시는 양식(즉, 자녀)으로부터 사탄을 멀리하게 하소서. (부하리)",
+            "artiZh": "奉安拉之名，主啊，求您使恶魔远离我们，并使恶魔远离您赐给我们的给养（即孩子）。（布哈里）",
+            "artiFr": "Au nom d'Allah, Ô Allah, éloigne Satan de nous et éloigne Satan de la subsistance que Tu nous accordes (c'est-à-dire les enfants). (HR. Bukhari)",
+            "artiDe": "Im Namen Allahs, O Allah, halte Satan von uns fern und halte Satan fern von der Versorgung, die Du uns gewährst (d.h. Kinder). (HR. Bukhari)",
+            "artiIt": "Nel nome di Allah, O Allah, tieni Satana lontano da noi e tieni Satana lontano dal sostentamento che ci concedi (cioè i figli). (HR. Bukhari)"
         },
         {
             "no": 27,
             "judul": "Doa Memohon Pertolongan untuk Berdzikir dan Beribadah",
             "arab": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
-            "arti": "Ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu. (HR. Abu Dawud dan An-Nasa’i)"
+            "arti": "Ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah dengan baik kepada-Mu. (HR. Abu Dawud dan An-Nasa’i)",
+            "artiEn": "O Allah, help me to remember You, to thank You, and to worship You well. (HR. Abu Dawud and An-Nasa’i)",
+            "artiJa": "アッラーよ、あなたを思い出し、あなたに感謝し、あなたに良く仕えることができるよう、私を助けてください。（アブー・ダーウード＆アン＝ナサーイー）",
+            "artiKo": "오 알라, 당신을 기억하고, 당신께 감사하며, 당신을 잘 숭배할 수 있도록 저를 도와 주소서. (아부 다우드 & 안나사이다)",
+            "artiZh": "主啊，求您帮助我记念您、感谢您，并好好地崇拜您。（艾布·达乌德 & 奈萨仪）",
+            "artiFr": "Ô Allah, aide-moi à me souvenir de Toi, à Te remercier et à T'adorer de la meilleure manière. (HR. Abu Dawud et An-Nasa’i)",
+            "artiDe": "O Allah, hilf mir, Deiner zu gedenken, Dir zu danken und Dich gut anzubeten. (HR. Abu Dawud und An-Nasa’i)",
+            "artiIt": "O Allah, aiutami a ricordarTi, a ringraziarTi e ad adorarTi nel modo migliore. (HR. Abu Dawud e An-Nasa’i)"
         },
         {
             "no": 28,
             "judul": "Doa Memohon Kemudahan Urusan",
             "arab": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
-            "arti": "Ya Allah, tidak ada kemudahan kecuali yang Engkau jadikan mudah, dan Engkau dapat menjadikan kesulitan menjadi mudah jika Engkau kehendaki. (Diriwayatkan oleh Ibnu Hibban; dinilai sahih oleh sejumlah ulama)"
+            "arti": "Ya Allah, tidak ada kemudahan kecuali yang Engkau jadikan mudah, dan Engkau dapat menjadikan kesulitan menjadi mudah jika Engkau kehendaki. (Diriwayatkan oleh Ibnu Hibban; dinilai sahih oleh sejumlah ulama)",
+            "artiEn": "O Allah, there is no ease except what You make easy, and You can make difficulty easy if You will. (Narrated by Ibnu Hibban; judged authentic by a number of scholars)",
+            "artiJa": "アッラーよ、あなたが容易にされたもの以外に容易なことはありません。そしてあなたは、お望みなら困難を容易にすることができます。（イブン・ヒッバーンによる伝承；多くの学者により真正と評価）",
+            "artiKo": "오 알라, 당신께서 쉽게 하시는 것 외에는 쉬운 것이 없으며, 당신께서는 원하시면 어려움을 쉽게 하실 수 있습니다. (이븐 히반 전승; 다수의 학자들에 의해 정통으로 평가됨)",
+            "artiZh": "主啊，除您使之容易的以外，没有容易的事；若您意欲，您能使困难变得容易。（伊本·希班传述；多数学者评为可靠）",
+            "artiFr": "Ô Allah, il n'y a de facilité que celle que Tu rends facile, et Tu peux rendre la difficulté facile si Tu le veux. (Rapporté par Ibnu Hibban ; jugé authentique par un certain nombre de savants)",
+            "artiDe": "O Allah, es gibt keine Leichtigkeit außer der, die Du leicht machst, und Du kannst Schwierigkeit leicht machen, wenn Du willst. (Überliefert von Ibnu Hibban; von einer Reihe von Gelehrten als authentisch eingestuft)",
+            "artiIt": "O Allah, non c'è facilità se non quella che Tu rendi facile, e Tu puoi rendere facile la difficoltà se vuoi. (Trasmesso da Ibnu Hibban; giudicato autentico da un certo numero di studiosi)"
         },
         {
             "no": 29,
             "judul": "Doa Memohon Hati yang Bersih dan Jiwa Bertakwa",
             "arab": "اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلَاهَا",
-            "arti": "Ya Allah, anugerahkan ketakwaan kepada jiwaku dan sucikanlah ia. Engkaulah sebaik-baik yang menyucikannya; Engkaulah Pelindung dan Penguasanya. (HR. Muslim)"
+            "arti": "Ya Allah, anugerahkan ketakwaan kepada jiwaku dan sucikanlah ia. Engkaulah sebaik-baik yang menyucikannya; Engkaulah Pelindung dan Penguasanya. (HR. Muslim)",
+            "artiEn": "O Allah, grant piety to my soul and purify it. You are the best to purify it; You are its Protector and Master. (HR. Muslim)",
+            "artiJa": "アッラーよ、私の魂に敬虔さを与え、それを清めてください。あなたはそれを清める最良の方です。あなたはその守護者であり主です。（ムスリム）",
+            "artiKo": "오 알라, 제 영혼에 경건함을 주시고 그것을 정화해 주소서. 당신은 그것을 정화하는 데 가장 훌륭하신 분이시며, 당신은 그 영혼의 보호자이자 주인이십니다. (무슬림)",
+            "artiZh": "主啊，求您赐予我的灵魂敬畏，并净化它。您是最能净化它的主；您是它的保护者和主宰。（穆斯林）",
+            "artiFr": "Ô Allah, accorde à mon âme sa piété et purifie-la. Tu es le meilleur à la purifier ; Tu es son Protecteur et son Maître. (HR. Muslim)",
+            "artiDe": "O Allah, schenke meiner Seele ihre Gottesfurcht und reinige sie. Du bist der Beste, sie zu reinigen; Du bist ihr Beschützer und Herr. (HR. Muslim)",
+            "artiIt": "O Allah, concedi alla mia anima la sua pietà e purificala. Tu sei il migliore a purificarla; Tu sei il suo Protettore e il suo Signore. (HR. Muslim)"
         },
         {
             "no": 30,
             "judul": "Doa Berlindung dari Ilmu yang Tidak Bermanfaat",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ وَمِنْ قَلْبٍ لَا يَخْشَعُ وَمِنْ نَفْسٍ لَا تَشْبَعُ وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari ilmu yang tidak bermanfaat, hati yang tidak khusyuk, jiwa yang tidak pernah puas, dan doa yang tidak dikabulkan. (HR. Muslim; diriwayatkan pula dalam Sunan Ibnu Majah dengan redaksi terkait)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari ilmu yang tidak bermanfaat, hati yang tidak khusyuk, jiwa yang tidak pernah puas, dan doa yang tidak dikabulkan. (HR. Muslim; diriwayatkan pula dalam Sunan Ibnu Majah dengan redaksi terkait)",
+            "artiEn": "O Allah, I seek refuge in You from knowledge that does not benefit, a heart that does not humble itself, a soul that is never satisfied, and a supplication that is not answered. (HR. Muslim; also narrated in Sunan Ibnu Majah with related wording)",
+            "artiJa": "アッラーよ、私は益のない知識、謙虚にならない心、決して満たされない魂、そして答えられない祈りから、あなたに庇護を求めます。（ムスリム；スナン・イブン・マージャにも関連する文言で伝承）",
+            "artiKo": "오 알라, 저는 유익하지 않은 지식과, 겸손하지 않은 마음과, 결코 만족하지 않는 영혼과, 응답받지 못하는 기도로부터 당신께 피난을 구합니다. (무슬림; 수난 이븐 마자에도 관련 문구로 전승됨)",
+            "artiZh": "主啊，我求您庇护我免于无益的知识、不谦卑的心、永不满足的灵魂和不被应答的祈祷。（穆斯林；伊本·马哲圣训集亦以相关措辞传述）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre une science qui ne profite pas, un cœur qui ne s'humilie pas, une âme qui n'est jamais satisfaite, et une invocation qui n'est pas exaucée. (HR. Muslim ; rapporté aussi dans les Sunan Ibnu Majah avec une formulation apparentée)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor Wissen, das nicht nützt, vor einem Herzen, das sich nicht demütigt, vor einer Seele, die nie zufrieden ist, und vor einem Bittgebet, das nicht erhört wird. (HR. Muslim; auch überliefert in Sunan Ibnu Majah mit verwandtem Wortlaut)",
+            "artiIt": "O Allah, cerco rifugio in Te dalla conoscenza che non giova, da un cuore che non si umilia, da un'anima che non è mai soddisfatta e da una supplica che non viene esaudita. (HR. Muslim; trasmesso anche nelle Sunan Ibnu Majah con formulazione correlata)"
         },
         {
             "no": 31,
             "judul": "Doa Berlindung dari Lemah, Malas, dan Siksa Kubur",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ وَالْبُخْلِ وَالْهَرَمِ وَعَذَابِ الْقَبْرِ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari kelemahan, kemalasan, kekikiran, kepikunan, dan azab kubur. (HR. Muslim)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari kelemahan, kemalasan, kekikiran, kepikunan, dan azab kubur. (HR. Muslim)",
+            "artiEn": "O Allah, I seek refuge in You from weakness, laziness, miserliness, senility, and the punishment of the grave. (HR. Muslim)",
+            "artiJa": "アッラーよ、私は無力、怠惰、吝嗇、老衰、そして墓の懲罰からあなたに庇護を求めます。（ムスリム）",
+            "artiKo": "오 알라, 저는 무력함과 게으름, 인색함, 노쇠, 그리고 무덤의 벌로부터 당신께 피난을 구합니다. (무슬림)",
+            "artiZh": "主啊，我求您庇护我免于虚弱、懒惰、吝啬、衰老和坟墓的刑罚。（穆斯林）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre la faiblesse, la paresse, l'avarice, la sénilité et le châtiment de la tombe. (HR. Muslim)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor Schwäche, Faulheit, Geiz, Altersschwäche und der Strafe des Grabes. (HR. Muslim)",
+            "artiIt": "O Allah, cerco rifugio in Te dalla debolezza, dalla pigrizia, dall'avarizia, dalla senilità e dal castigo della tomba. (HR. Muslim)"
         },
         {
             "no": 32,
             "judul": "Doa Memohon Ampunan dan Keselamatan",
             "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
-            "arti": "Ya Allah, aku memohon ampunan dan keselamatan kepada-Mu di dunia dan akhirat. (HR. Abu Dawud dan Ibnu Majah)"
+            "arti": "Ya Allah, aku memohon ampunan dan keselamatan kepada-Mu di dunia dan akhirat. (HR. Abu Dawud dan Ibnu Majah)",
+            "artiEn": "O Allah, I ask You for pardon and well-being in this world and the Hereafter. (HR. Abu Dawud and Ibnu Majah)",
+            "artiJa": "アッラーよ、私はあなたに現世と来世における赦しと安寧を求めます。（アブー・ダーウード＆イブン・マージャ）",
+            "artiKo": "오 알라, 저는 현세와 내세에서 용서와 안녕을 당신께 구합니다. (아부 다우드 & 이븐 마자)",
+            "artiZh": "主啊，我向您祈求今世和后世的宽恕与安康。（艾布·达乌德 & 伊本·马哲）",
+            "artiFr": "Ô Allah, je Te demande le pardon et le bien-être dans ce monde et dans l'au-delà. (HR. Abu Dawud et Ibnu Majah)",
+            "artiDe": "O Allah, ich bitte Dich um Vergebung und Wohlergehen im Diesseits und im Jenseits. (HR. Abu Dawud und Ibnu Majah)",
+            "artiIt": "O Allah, Ti chiedo perdono e benessere in questo mondo e nell'Aldilà. (HR. Abu Dawud e Ibnu Majah)"
         },
         {
             "no": 33,
             "judul": "Doa Memohon Kebaikan Seluruhnya dan Berlindung dari Keburukan",
             "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ عَاجِلِهِ وَآجِلِهِ مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ عَاجِلِهِ وَآجِلِهِ مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ",
-            "arti": "Ya Allah, aku memohon seluruh kebaikan, yang segera maupun yang kemudian, yang kuketahui maupun yang tidak kuketahui. Aku berlindung kepada-Mu dari seluruh keburukan, yang segera maupun yang kemudian, yang kuketahui maupun yang tidak kuketahui. (HR. Ibnu Majah; dinilai sahih oleh sejumlah ulama)"
+            "arti": "Ya Allah, aku memohon seluruh kebaikan, yang segera maupun yang kemudian, yang kuketahui maupun yang tidak kuketahui. Aku berlindung kepada-Mu dari seluruh keburukan, yang segera maupun yang kemudian, yang kuketahui maupun yang tidak kuketahui. (HR. Ibnu Majah; dinilai sahih oleh sejumlah ulama)",
+            "artiEn": "O Allah, I ask You for all good, immediate and later, what I know of it and what I do not know. I seek refuge in You from all evil, immediate and later, what I know of it and what I do not know. (HR. Ibnu Majah; judged authentic by a number of scholars)",
+            "artiJa": "アッラーよ、私はすべての善を求めます。すぐのものも後のものも、私が知っているものも知らないものも。私はすべての悪からあなたに庇護を求めます。すぐのものも後のものも、私が知っているものも知らないものも。（イブン・マージャ；多くの学者により真正と評価）",
+            "artiKo": "오 알라, 저는 모든 선을 구합니다. 당장의 것이든 나중의 것이든, 제가 아는 것이든 모르는 것이든. 저는 모든 악으로부터 당신께 피난을 구합니다. 당장의 것이든 나중의 것이든, 제가 아는 것이든 모르는 것이든. (이븐 마자; 다수의 학자들에 의해 정통으로 평가됨)",
+            "artiZh": "主啊，我向您祈求一切善，无论是即刻的还是将来的，是我知道的还是我不知道的。我求您庇护我免于一切恶，无论是即刻的还是将来的，是我知道的还是我不知道的。（伊本·马哲；多数学者评为可靠）",
+            "artiFr": "Ô Allah, je Te demande tout le bien, l'immédiat et le différé, celui que je connais et celui que je ne connais pas. Je cherche refuge auprès de Toi contre tout le mal, l'immédiat et le différé, celui que je connais et celui que je ne connais pas. (HR. Ibnu Majah ; jugé authentique par un certain nombre de savants)",
+            "artiDe": "O Allah, ich bitte Dich um alles Gute, das baldige und das spätere, das ich kenne und das ich nicht kenne. Ich suche Zuflucht bei Dir vor allem Bösen, dem baldigen und dem späteren, das ich kenne und das ich nicht kenne. (HR. Ibnu Majah; von einer Reihe von Gelehrten als authentisch eingestuft)",
+            "artiIt": "O Allah, Ti chiedo ogni bene, immediato e futuro, quello che conosco e quello che non conosco. Cerco rifugio in Te da ogni male, immediato e futuro, quello che conosco e quello che non conosco. (HR. Ibnu Majah; giudicato autentico da un certo numero di studiosi)"
         },
         {
             "no": 34,
             "judul": "Doa Memohon Surga dan Berlindung dari Neraka",
             "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
-            "arti": "Ya Allah, aku memohon surga kepada-Mu dan berlindung kepada-Mu dari neraka. (HR. Abu Dawud)"
+            "arti": "Ya Allah, aku memohon surga kepada-Mu dan berlindung kepada-Mu dari neraka. (HR. Abu Dawud)",
+            "artiEn": "O Allah, I ask You for Paradise and seek refuge in You from the Fire. (HR. Abu Dawud)",
+            "artiJa": "アッラーよ、私はあなたに天国を求め、地獄からあなたに庇護を求めます。（アブー・ダーウード）",
+            "artiKo": "오 알라, 저는 당신께 천국을 구하고 지옥으로부터 당신께 피난을 구합니다. (아부 다우드)",
+            "artiZh": "主啊，我向您祈求天堂，并求您庇护我免于火狱。（艾布·达乌德）",
+            "artiFr": "Ô Allah, je Te demande le Paradis et je cherche refuge auprès de Toi contre le Feu. (HR. Abu Dawud)",
+            "artiDe": "O Allah, ich bitte Dich um das Paradies und suche Zuflucht bei Dir vor dem Feuer. (HR. Abu Dawud)",
+            "artiIt": "O Allah, Ti chiedo il Paradiso e cerco rifugio in Te dal Fuoco. (HR. Abu Dawud)"
         },
         {
             "no": 35,
             "judul": "Doa Memohon Perlindungan dari Empat Perkara",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ وَمِنْ قَلْبٍ لَا يَخْشَعُ وَمِنْ نَفْسٍ لَا تَشْبَعُ وَمِنْ دُعَاءٍ لَا يُسْمَعُ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari ilmu yang tidak bermanfaat, hati yang tidak khusyuk, jiwa yang tidak puas, dan doa yang tidak didengar. (HR. Ibnu Majah)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari ilmu yang tidak bermanfaat, hati yang tidak khusyuk, jiwa yang tidak puas, dan doa yang tidak didengar. (HR. Ibnu Majah)",
+            "artiEn": "O Allah, I seek refuge in You from knowledge that does not benefit, a heart that does not humble itself, a soul that is not satisfied, and a supplication that is not heard. (HR. Ibnu Majah)",
+            "artiJa": "アッラーよ、私は益のない知識、謙虚にならない心、満たされない魂、そして聞かれない祈りから、あなたに庇護を求めます。（イブン・マージャ）",
+            "artiKo": "오 알라, 저는 유익하지 않은 지식과, 겸손하지 않은 마음과, 만족하지 않는 영혼과, 들리지 않는 기도로부터 당신께 피난을 구합니다. (이븐 마자)",
+            "artiZh": "主啊，我求您庇护我免于无益的知识、不谦卑的心、不满足的灵魂和不被听闻的祈祷。（伊本·马哲）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre une science qui ne profite pas, un cœur qui ne s'humilie pas, une âme qui n'est pas satisfaite, et une invocation qui n'est pas entendue. (HR. Ibnu Majah)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor Wissen, das nicht nützt, vor einem Herzen, das sich nicht demütigt, vor einer Seele, die nicht zufrieden ist, und vor einem Bittgebet, das nicht gehört wird. (HR. Ibnu Majah)",
+            "artiIt": "O Allah, cerco rifugio in Te dalla conoscenza che non giova, da un cuore che non si umilia, da un'anima che non è soddisfatta e da una supplica che non viene ascoltata. (HR. Ibnu Majah)"
         },
         {
             "no": 36,
             "judul": "Doa Memohon Petunjuk saat Menghadapi Perselisihan",
             "arab": "اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ",
-            "arti": "Ya Allah, Tuhan Jibril, Mikail, dan Israfil, Pencipta langit dan bumi, Yang mengetahui yang gaib dan nyata, Engkau memutuskan perkara yang diperselisihkan hamba-hamba-Mu. Tunjukkanlah kepadaku kebenaran dalam perkara yang diperselisihkan dengan izin-Mu. Engkau memberi petunjuk kepada siapa yang Engkau kehendaki menuju jalan yang lurus. (HR. Muslim)"
+            "arti": "Ya Allah, Tuhan Jibril, Mikail, dan Israfil, Pencipta langit dan bumi, Yang mengetahui yang gaib dan nyata, Engkau memutuskan perkara yang diperselisihkan hamba-hamba-Mu. Tunjukkanlah kepadaku kebenaran dalam perkara yang diperselisihkan dengan izin-Mu. Engkau memberi petunjuk kepada siapa yang Engkau kehendaki menuju jalan yang lurus. (HR. Muslim)",
+            "artiEn": "O Allah, Lord of Jibril, Mikail, and Israfil, Creator of the heavens and the earth, Knower of the unseen and the seen, You judge between Your servants concerning that in which they differ. Guide me to the truth in what is disputed, by Your permission. Indeed, You guide whom You will to a straight path. (HR. Muslim)",
+            "artiJa": "アッラーよ、ジブリール、ミーカーイール、イスラーフィールの主、天と地の創造者、見えざるものと見えるものを知る方よ、あなたはあなたのしもべたちが意見を異にする事柄について裁かれます。あなたの御許しにより、意見が分かれた事柄における真理へ私を導いてください。まことにあなたは、御心にかなう者をまっすぐな道へ導かれます。（ムスリム）",
+            "artiKo": "오 알라, 지브릴과 미카일과 이스라필의 주님, 하늘과 땅의 창조자, 보이지 않는 것과 보이는 것을 아시는 분이여, 당신은 당신의 종들이 서로 다투는 일에 대해 심판하십니다. 당신의 허락으로 의견이 갈린 일에 있어서 진리로 저를 인도해 주소서. 참으로 당신은 원하시는 자를 곧은 길로 인도하십니다. (무슬림)",
+            "artiZh": "主啊，吉卜利勒、米卡伊勒和伊斯拉菲勒的主，天地万物的创造者，全知幽玄与显现的主，您裁决您的仆人们所争论的事。求您凭您的许可引导我走向争论中的真理。您确实引导您所意欲的人走向正道。（穆斯林）",
+            "artiFr": "Ô Allah, Seigneur de Jibril, Mikail et Israfil, Créateur des cieux et de la terre, Connaisseur de l'invisible et du visible, Tu juges entre Tes serviteurs au sujet de ce en quoi ils divergent. Guide-moi vers la vérité dans ce qui fait l'objet de divergence, par Ta permission. En vérité, Tu guides qui Tu veux vers un chemin droit. (HR. Muslim)",
+            "artiDe": "O Allah, Herr von Jibril, Mikail und Israfil, Schöpfer der Himmel und der Erde, Kenner des Verborgenen und des Sichtbaren, Du richtest zwischen Deinen Dienern über das, worin sie uneins sind. Leite mich mit Deiner Erlaubnis zur Wahrheit in dem, worüber man uneins ist. Wahrlich, Du leitest, wen Du willst, zu einem geraden Weg. (HR. Muslim)",
+            "artiIt": "O Allah, Signore di Jibril, Mikail e Israfil, Creatore dei cieli e della terra, Conoscitore dell'invisibile e del visibile, Tu giudichi tra i Tuoi servi su ciò in cui divergono. Guidami alla verità in ciò su cui si è in disaccordo, con il Tuo permesso. In verità Tu guidi chi vuoi verso un sentiero retto. (HR. Muslim)"
         },
         {
             "no": 37,
             "judul": "Doa Memohon Ampunan ketika Rukuk dan Sujud",
             "arab": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ اللَّهُمَّ اغْفِرْ لِي",
-            "arti": "Mahasuci Engkau, ya Allah Tuhan kami, dan segala puji bagi-Mu. Ya Allah, ampunilah aku. (HR. Bukhari dan Muslim)"
+            "arti": "Mahasuci Engkau, ya Allah Tuhan kami, dan segala puji bagi-Mu. Ya Allah, ampunilah aku. (HR. Bukhari dan Muslim)",
+            "artiEn": "Glory be to You, O Allah our Lord, and all praise be to You. O Allah, forgive me. (HR. Bukhari and Muslim)",
+            "artiJa": "あなたは清らかです、アッラーよ、私たちの主よ、そしてすべての賛美はあなたにあります。アッラーよ、私をお赦しください。（ブハーリー＆ムスリム）",
+            "artiKo": "당신은 거룩하십니다, 오 알라, 저희의 주님, 모든 찬양은 당신께 있습니다. 오 알라, 저를 용서해 주소서. (부하리 & 무슬림)",
+            "artiZh": "赞您超绝，主啊，我们的主，一切赞颂归于您。主啊，求您饶恕我。（布哈里 & 穆斯林）",
+            "artiFr": "Gloire à Toi, Ô Allah notre Seigneur, et louange à Toi. Ô Allah, pardonne-moi. (HR. Bukhari et Muslim)",
+            "artiDe": "Gepriesen seist Du, O Allah unser Herr, und alles Lob gebührt Dir. O Allah, vergib mir. (HR. Bukhari und Muslim)",
+            "artiIt": "Gloria a Te, O Allah nostro Signore, e lode a Te. O Allah, perdonami. (HR. Bukhari e Muslim)"
         },
         {
             "no": 38,
             "judul": "Doa Berlindung dari Fitnah Kehidupan dan Kematian",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari fitnah kehidupan dan kematian. (HR. Bukhari dan Muslim)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari fitnah kehidupan dan kematian. (HR. Bukhari dan Muslim)",
+            "artiEn": "O Allah, I seek refuge in You from the trials of life and death. (HR. Bukhari and Muslim)",
+            "artiJa": "アッラーよ、私は生と死の試練からあなたに庇護を求めます。（ブハーリー＆ムスリム）",
+            "artiKo": "오 알라, 저는 삶과 죽음의 시련으로부터 당신께 피난을 구합니다. (부하리 & 무슬림)",
+            "artiZh": "主啊，我求您庇护我免于生与死的考验。（布哈里 & 穆斯林）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre les épreuves de la vie et de la mort. (HR. Bukhari et Muslim)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor den Prüfungen des Lebens und des Todes. (HR. Bukhari und Muslim)",
+            "artiIt": "O Allah, cerco rifugio in Te dalle prove della vita e della morte. (HR. Bukhari e Muslim)"
         },
         {
             "no": 39,
             "judul": "Doa Memohon Perlindungan dari Fitnah Api Neraka dan Azab Kubur",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ فِتْنَةِ النَّارِ وَعَذَابِ النَّارِ وَفِتْنَةِ الْقَبْرِ وَعَذَابِ الْقَبْرِ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari fitnah dan azab neraka serta fitnah dan azab kubur. (HR. Muslim; diriwayatkan pula dalam Sunan Ibnu Majah)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari fitnah dan azab neraka serta fitnah dan azab kubur. (HR. Muslim; diriwayatkan pula dalam Sunan Ibnu Majah)",
+            "artiEn": "O Allah, I seek refuge in You from the trial and punishment of the Fire and from the trial and punishment of the grave. (HR. Muslim; also narrated in Sunan Ibnu Majah)",
+            "artiJa": "アッラーよ、私は火の試練と懲罰、そして墓の試練と懲罰から、あなたに庇護を求めます。（ムスリム；スナン・イブン・マージャにも伝承）",
+            "artiKo": "오 알라, 저는 불의 시련과 벌, 그리고 무덤의 시련과 벌로부터 당신께 피난을 구합니다. (무슬림; 수난 이븐 마자에도 전승됨)",
+            "artiZh": "主啊，我求您庇护我免于火狱的考验和刑罚，以及坟墓的考验和刑罚。（穆斯林；伊本·马哲圣训集亦有传述）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre l'épreuve et le châtiment du Feu ainsi que contre l'épreuve et le châtiment de la tombe. (HR. Muslim ; rapporté aussi dans les Sunan Ibnu Majah)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor der Prüfung und Strafe des Feuers sowie vor der Prüfung und Strafe des Grabes. (HR. Muslim; auch überliefert in Sunan Ibnu Majah)",
+            "artiIt": "O Allah, cerco rifugio in Te dalla prova e dal castigo del Fuoco e dalla prova e dal castigo della tomba. (HR. Muslim; trasmesso anche nelle Sunan Ibnu Majah)"
         },
         {
             "no": 40,
             "judul": "Doa Memohon Perlindungan dari Akhlak dan Amal Buruk",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ وَالْأَعْمَالِ وَالْأَهْوَاءِ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari akhlak, amal, dan hawa nafsu yang mungkar. (HR. At-Tirmidzi)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari akhlak, amal, dan hawa nafsu yang mungkar. (HR. At-Tirmidzi)",
+            "artiEn": "O Allah, I seek refuge in You from evil morals, evil deeds, and evil desires. (HR. At-Tirmidzi)",
+            "artiJa": "アッラーよ、私は悪い品性、悪い行い、そして悪い欲望から、あなたに庇護を求めます。（アッ＝ティルミズィー）",
+            "artiKo": "오 알라, 저는 악한 도덕과 악한 행위와 악한 욕망으로부터 당신께 피난을 구합니다. (앗티르미지)",
+            "artiZh": "主啊，我求您庇护我免于恶劣的品德、恶劣的行为和恶劣的欲望。（提尔密济）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre les mauvaises mœurs, les mauvaises œuvres et les mauvais désirs. (HR. At-Tirmidzi)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor verwerflichen Charaktereigenschaften, Taten und Begierden. (HR. At-Tirmidzi)",
+            "artiIt": "O Allah, cerco rifugio in Te dalla morale riprovevole, dalle opere riprovevoli e dai desideri riprovevoli. (HR. At-Tirmidzi)"
         },
         {
             "no": 41,
             "judul": "Doa Memohon Kebaikan pada Pendengaran, Penglihatan, dan Hati",
             "arab": "اللَّهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي وَاجْعَلْهُمَا الْوَارِثَ مِنِّي",
-            "arti": "Ya Allah, berilah aku manfaat melalui pendengaran dan penglihatanku, dan jadikan keduanya tetap terjaga hingga akhir hayatku. (HR. At-Tirmidzi; redaksi doa memiliki beberapa riwayat)"
+            "arti": "Ya Allah, berilah aku manfaat melalui pendengaran dan penglihatanku, dan jadikan keduanya tetap terjaga hingga akhir hayatku. (HR. At-Tirmidzi; redaksi doa memiliki beberapa riwayat)",
+            "artiEn": "O Allah, grant me benefit through my hearing and my sight, and make them remain with me until the end of my life. (HR. At-Tirmidzi; the wording of the supplication has several narrations)",
+            "artiJa": "アッラーよ、私の聴覚と視覚を通して私に益を与え、その両方を私の生涯の終わりまで保たせてください。（アッ＝ティルミズィー；この祈りの文言にはいくつかの伝承がある）",
+            "artiKo": "오 알라, 제 청각과 시각을 통해 저에게 유익을 주시고, 그 둘을 제 생애 끝까지 유지되게 하소서. (앗티르미지; 이 기도의 문구에는 여러 전승이 있음)",
+            "artiZh": "主啊，求您使我的听觉和视觉对我有益，并使它们伴随我直到生命终结。（提尔密济；该祈祷词有多种传述）",
+            "artiFr": "Ô Allah, accorde-moi de profiter de mon ouïe et de ma vue, et fais qu'elles me restent jusqu'à la fin de ma vie. (HR. At-Tirmidzi ; la formulation de l'invocation connaît plusieurs narrations)",
+            "artiDe": "O Allah, lass mich Nutzen haben durch mein Gehör und mein Augenlicht, und lass beide bis zum Ende meines Lebens bei mir bleiben. (HR. At-Tirmidzi; der Wortlaut des Bittgebets hat mehrere Überlieferungen)",
+            "artiIt": "O Allah, concedimi di trarre beneficio dal mio udito e dalla mia vista, e fa' che entrambi restino con me fino alla fine della mia vita. (HR. At-Tirmidzi; la formulazione della supplica ha diverse narrazioni)"
         },
         {
             "no": 42,
             "judul": "Doa Memohon Keteguhan dan Perlindungan dari Hilangnya Nikmat",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari hilangnya nikmat-Mu, berubahnya keselamatan yang Engkau berikan, datangnya hukuman secara tiba-tiba, dan seluruh kemurkaan-Mu. (HR. Muslim)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari hilangnya nikmat-Mu, berubahnya keselamatan yang Engkau berikan, datangnya hukuman secara tiba-tiba, dan seluruh kemurkaan-Mu. (HR. Muslim)",
+            "artiEn": "O Allah, I seek refuge in You from the loss of Your blessing, the change of the safety You have granted, the sudden coming of punishment, and all of Your wrath. (HR. Muslim)",
+            "artiJa": "アッラーよ、私はあなたの恵みが失われること、あなたが与えた安全が変わること、罰が突然やって来ること、そしてあなたのすべての怒りから、あなたに庇護を求めます。（ムスリム）",
+            "artiKo": "오 알라, 저는 당신의 은혜가 사라지는 것과 당신이 주신 안전이 변하는 것, 벌이 갑자기 오는 것, 그리고 당신의 모든 진노로부터 당신께 피난을 구합니다. (무슬림)",
+            "artiZh": "主啊，我求您庇护我免于失去您的恩典、您所赐平安的改变、惩罚的突然降临和您的一切愤怒。（穆斯林）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre la disparition de Ton bienfait, le changement de la sécurité que Tu m'as accordée, la venue soudaine du châtiment, et toute Ta colère. (HR. Muslim)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor dem Verlust Deiner Gnade, vor der Veränderung der Sicherheit, die Du mir gewährt hast, vor dem plötzlichen Kommen der Strafe und vor all Deinem Zorn. (HR. Muslim)",
+            "artiIt": "O Allah, cerco rifugio in Te dalla perdita della Tua grazia, dal cambiamento della sicurezza che mi hai concesso, dal sopraggiungere improvviso del castigo e da tutta la Tua ira. (HR. Muslim)"
         },
         {
             "no": 43,
             "judul": "Doa Memohon Perlindungan dari Kesulitan Utang dan Tekanan Orang",
             "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْبُخْلِ وَالْجُبْنِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
-            "arti": "Ya Allah, aku berlindung kepada-Mu dari kegelisahan dan kesedihan, kelemahan dan kemalasan, kekikiran dan ketakutan, lilitan utang, serta tekanan orang lain. (HR. Bukhari)"
+            "arti": "Ya Allah, aku berlindung kepada-Mu dari kegelisahan dan kesedihan, kelemahan dan kemalasan, kekikiran dan ketakutan, lilitan utang, serta tekanan orang lain. (HR. Bukhari)",
+            "artiEn": "O Allah, I seek refuge in You from anxiety and sorrow, weakness and laziness, miserliness and cowardice, the burden of debt, and the domination of others. (HR. Bukhari)",
+            "artiJa": "アッラーよ、私は不安と悲しみ、無力と怠惰、吝嗇と臆病、借金の重荷、そして他人の圧迫から、あなたに庇護を求めます。（ブハーリー）",
+            "artiKo": "오 알라, 저는 불안과 슬픔, 무력함과 게으름, 인색함과 비겁함, 빚의 무거움, 그리고 타인의 억압으로부터 당신께 피난을 구합니다. (부하리)",
+            "artiZh": "主啊，我求您庇护我免于焦虑和悲伤、虚弱和懒惰、吝啬和怯懦、债务的重压以及他人的压迫。（布哈里）",
+            "artiFr": "Ô Allah, je cherche refuge auprès de Toi contre l'anxiété et le chagrin, la faiblesse et la paresse, l'avarice et la lâcheté, le fardeau de la dette, ainsi que la domination des autres. (HR. Bukhari)",
+            "artiDe": "O Allah, ich suche Zuflucht bei Dir vor Sorge und Kummer, Schwäche und Faulheit, Geiz und Feigheit, der Last der Schulden sowie der Bedrängnis durch andere. (HR. Bukhari)",
+            "artiIt": "O Allah, cerco rifugio in Te dall'ansia e dalla tristezza, dalla debolezza e dalla pigrizia, dall'avarizia e dalla codardia, dal peso del debito e dall'oppressione degli altri. (HR. Bukhari)"
         },
         {
             "no": 44,
             "judul": "Doa setelah Mendengar Azan",
             "arab": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلَاةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
-            "arti": "Ya Allah, Tuhan pemilik seruan yang sempurna dan salat yang akan didirikan, berilah Muhammad al-wasilah dan keutamaan, serta tempatkanlah beliau pada kedudukan terpuji yang telah Engkau janjikan. (HR. Bukhari)"
+            "arti": "Ya Allah, Tuhan pemilik seruan yang sempurna dan salat yang akan didirikan, berilah Muhammad al-wasilah dan keutamaan, serta tempatkanlah beliau pada kedudukan terpuji yang telah Engkau janjikan. (HR. Bukhari)",
+            "artiEn": "O Allah, Lord of this perfect call and the prayer to be established, grant Muhammad al-wasilah and excellence, and raise him to the praised station that You have promised him. (HR. Bukhari)",
+            "artiJa": "アッラーよ、この完全な呼びかけと行われる礼拝の主よ、ムハンマドにアル＝ワシーラと卓越性を与え、あなたが約束された称賛される地位に彼を置いてください。（ブハーリー）",
+            "artiKo": "오 알라, 이 완전한 부름과 세워질 기도의 주님이여, 무함마드에게 알와실라와 탁월함을 주시고, 당신께서 약속하신 찬양받는 지위에 그를 세워 주소서. (부하리)",
+            "artiZh": "主啊，这完美召唤和将要成立的拜功的主啊，求您赐予穆罕默德瓦西拉和优越，并使他到达您所许诺的受赞颂的地位。（布哈里）",
+            "artiFr": "Ô Allah, Seigneur de cet appel parfait et de la prière qui va être accomplie, accorde à Muhammad al-wasilah et l'excellence, et élève-le à la station louée que Tu lui as promise. (HR. Bukhari)",
+            "artiDe": "O Allah, Herr dieses vollkommenen Rufes und des Gebets, das verrichtet wird, gewähre Muhammad al-wasilah und Vorzüglichkeit, und erwecke ihn zu dem gepriesenen Rang, den Du ihm versprochen hast. (HR. Bukhari)",
+            "artiIt": "O Allah, Signore di questa chiamata perfetta e della preghiera che sta per essere celebrata, concedi a Muhammad al-wasilah e l'eccellenza, e innalzalo alla stazione lodata che gli hai promesso. (HR. Bukhari)"
         },
         {
             "no": 45,
             "judul": "Doa Memohon Perlindungan saat Memasuki Suatu Negeri",
             "arab": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَمَا أَظْلَلْنَ وَرَبَّ الْأَرَضِينَ السَّبْعِ وَمَا أَقْلَلْنَ وَرَبَّ الشَّيَاطِينِ وَمَا أَضْلَلْنَ وَرَبَّ الرِّيَاحِ وَمَا ذَرَيْنَ أَسْأَلُكَ خَيْرَ هَذِهِ الْقَرْيَةِ وَخَيْرَ أَهْلِهَا وَخَيْرَ مَا فِيهَا وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ أَهْلِهَا وَشَرِّ مَا فِيهَا",
-            "arti": "Ya Allah, Tuhan tujuh langit dan segala yang dinaunginya, Tuhan tujuh bumi dan segala yang dipikulnya, Tuhan para setan dan yang disesatkannya, serta Tuhan angin dan yang diterbangkannya. Aku memohon kebaikan negeri ini, penduduknya, dan segala yang ada di dalamnya, serta berlindung kepada-Mu dari keburukan negeri ini, penduduknya, dan segala yang ada di dalamnya. (Diriwayatkan oleh An-Nasa’i; dinilai hasan oleh sejumlah ulama)"
+            "arti": "Ya Allah, Tuhan tujuh langit dan segala yang dinaunginya, Tuhan tujuh bumi dan segala yang dipikulnya, Tuhan para setan dan yang disesatkannya, serta Tuhan angin dan yang diterbangkannya. Aku memohon kebaikan negeri ini, penduduknya, dan segala yang ada di dalamnya, serta berlindung kepada-Mu dari keburukan negeri ini, penduduknya, dan segala yang ada di dalamnya. (Diriwayatkan oleh An-Nasa’i; dinilai hasan oleh sejumlah ulama)",
+            "artiEn": "O Allah, Lord of the seven heavens and all that they shade, Lord of the seven earths and all that they carry, Lord of the devils and all that they mislead, and Lord of the winds and all that they scatter. I ask You for the good of this town, its people, and all that is in it, and I seek refuge in You from its evil, the evil of its people, and the evil of all that is in it. (Narrated by An-Nasa’i; judged hasan by a number of scholars)",
+            "artiJa": "アッラーよ、七つの天とそれらが覆うすべてのものの主、七つの地とそれらが担うすべてのものの主、シャイターンたちと彼らが迷わせたすべてのものの主、そして風とそれらが撒き散らすすべてのものの主よ。私はこの町の善、その住民の善、そしてその中にあるすべてのものの善をあなたに求めます。そしてこの町の悪、その住民の悪、そしてその中にあるすべてのものの悪から、あなたに庇護を求めます。（アン＝ナサーイーによる伝承；多くの学者によりハサンと評価）",
+            "artiKo": "오 알라, 일곱 하늘과 그들이 그늘지게 하는 모든 것의 주님, 일곱 땅과 그들이 짊어지는 모든 것의 주님, 악마들과 그들이 미혹한 모든 것의 주님, 그리고 바람과 그들이 흩날리는 모든 것의 주님이여. 저는 이 마을의 선과 그 주민의 선과 그 안에 있는 모든 것의 선을 당신께 구하고, 이 마을의 악과 그 주민의 악과 그 안에 있는 모든 것의 악으로부터 당신께 피난을 구합니다. (안나사이다 전승; 다수의 학자들에 의해 하산으로 평가됨)",
+            "artiZh": "主啊，七重天及其所遮蔽的一切的主，七重大地及其所承载的一切的主，恶魔们及其所误导的一切的主，风及其所吹散的一切的主。我向您祈求这座城镇的好、其居民的好和其中一切的好，并求您庇护我免于它的恶、其居民的恶和其中一切的恶。（奈萨仪传述；多数学者评为优良）",
+            "artiFr": "Ô Allah, Seigneur des sept cieux et de tout ce qu'ils couvrent, Seigneur des sept terres et de tout ce qu'elles portent, Seigneur des démons et de tout ce qu'ils égarent, et Seigneur des vents et de tout ce qu'ils dispersent. Je Te demande le bien de cette ville, de ses habitants et de tout ce qui s'y trouve, et je cherche refuge auprès de Toi contre son mal, le mal de ses habitants et le mal de tout ce qui s'y trouve. (Rapporté par An-Nasa’i ; jugé hasan par un certain nombre de savants)",
+            "artiDe": "O Allah, Herr der sieben Himmel und all dessen, was sie beschatten, Herr der sieben Erden und all dessen, was sie tragen, Herr der Teufel und all dessen, was sie irreführen, und Herr der Winde und all dessen, was sie verwehen. Ich bitte Dich um das Gute dieser Stadt, ihrer Bewohner und all dessen, was in ihr ist, und ich suche Zuflucht bei Dir vor ihrem Übel, dem Übel ihrer Bewohner und dem Übel all dessen, was in ihr ist. (Überliefert von An-Nasa’i; von einer Reihe von Gelehrten als hasan eingestuft)",
+            "artiIt": "O Allah, Signore dei sette cieli e di tutto ciò che essi coprono, Signore delle sette terre e di tutto ciò che esse sostengono, Signore dei demoni e di tutto ciò che essi sviano, e Signore dei venti e di tutto ciò che essi disperdono. Ti chiedo il bene di questa città, dei suoi abitanti e di tutto ciò che vi si trova, e cerco rifugio in Te dal suo male, dal male dei suoi abitanti e dal male di tutto ciò che vi si trova. (Trasmesso da An-Nasa’i; giudicato hasan da un certo numero di studiosi)"
         },
         {
             "no": 46,
             "judul": "Doa ketika Mengalami Kesulitan",
             "arab": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ وَأَصْلِحْ لِي شَأْنِي كُلَّهُ لَا إِلَهَ إِلَّا أَنْتَ",
-            "arti": "Ya Allah, rahmat-Mu yang kuharapkan. Jangan Engkau serahkan aku kepada diriku sendiri walau sekejap mata, dan perbaikilah seluruh urusanku. Tiada Tuhan selain Engkau. (HR. Abu Dawud)"
+            "arti": "Ya Allah, rahmat-Mu yang kuharapkan. Jangan Engkau serahkan aku kepada diriku sendiri walau sekejap mata, dan perbaikilah seluruh urusanku. Tiada Tuhan selain Engkau. (HR. Abu Dawud)",
+            "artiEn": "O Allah, it is Your mercy that I hope for. Do not leave me to myself even for the blink of an eye, and rectify all my affairs. There is no god but You. (HR. Abu Dawud)",
+            "artiJa": "アッラーよ、私が望むのはあなたの慈悲です。瞬きの間でも私を私自身に委ねないでください。そして私のすべての事柄を正してください。あなた以外に神はいません。（アブー・ダーウード）",
+            "artiKo": "오 알라, 제가 바라는 것은 당신의 자비입니다. 눈 깜짝할 순간이라도 저를 저 자신에게 맡기지 마시고, 저의 모든 일을 바로잡아 주소서. 당신 외에는 신이 없습니다. (아부 다우드)",
+            "artiZh": "主啊，我所盼望的是您的仁慈。求您不要把我托付给我自己，哪怕眨眼之间，并改善我的一切事务。除您之外，别无应受崇拜者。（艾布·达乌德）",
+            "artiFr": "Ô Allah, c'est Ta miséricorde que j'espère. Ne m'abandonne pas à moi-même, même le temps d'un clin d'œil, et améliore toutes mes affaires. Il n'y a de divinité que Toi. (HR. Abu Dawud)",
+            "artiDe": "O Allah, auf Deine Barmherzigkeit hoffe ich. Überlasse mich nicht mir selbst, auch nicht für einen Augenblick, und richte alle meine Angelegenheiten auf. Es gibt keinen Gott außer Dir. (HR. Abu Dawud)",
+            "artiIt": "O Allah, è la Tua misericordia che spero. Non abbandonarmi a me stesso neppure per un battito di ciglia, e sistema tutti i miei affari. Non c'è divinità all'infuori di Te. (HR. Abu Dawud)"
         }
     ]
 }
